@@ -1,5 +1,7 @@
 # 24/7 Agents and the African Web
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24659288.svg)](https://doi.org/10.5281/zenodo.24659288)
+
 **The Agentic Exclusion Gap or the Social Leapfrog.** Africa's web is open to AI agents. The gap is in the chat and the wallet.
 
 Original research by [Tom Bruno](https://tbrunoh.github.io/), 29 November 2026. Read the report: [paper/24-7-Agents-African-Web.pdf](paper/24-7-Agents-African-Web.pdf) or the [web version](https://tbrunoh.github.io/agentic-fork/). Preregistered on the Open Science Framework: [osf.io/p6xet](https://osf.io/p6xet).
@@ -49,6 +51,6 @@ The author works at Google. This is personal research using public data and publ
 
 ## Cite
 
-Tom Bruno (2026). *24/7 Agents and the African Web: The Agentic Exclusion Gap or the Social Leapfrog.* https://tbrunoh.github.io/agentic-fork/. Preregistration: https://osf.io/p6xet
+Tom Bruno (2026). *24/7 Agents and the African Web: The Agentic Exclusion Gap or the Social Leapfrog.* https://tbrunoh.github.io/agentic-fork/. Data and code: [doi:10.5281/zenodo.24659288](https://doi.org/10.5281/zenodo.24659288). Preregistration: https://osf.io/p6xet
 
 Text, figures and data are under CC BY 4.0 (see `LICENSE-CONTENT.md`); code is under Apache 2.0 (see `LICENSE`).

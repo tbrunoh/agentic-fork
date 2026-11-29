@@ -1,0 +1,9 @@
+{
+  "name": "agentic-fork-report",
+  "private": true,
+  "description": "Fonts for building the report PDF",
+  "dependencies": {
+    "@fontsource/inter": "^5.1.0",
+    "@fontsource/newsreader": "^5.1.0"
+  }
+}

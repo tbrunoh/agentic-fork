@@ -1,0 +1,372 @@
+<body>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="band"></div>
+  <svg class="art" viewBox="0 0 1000 240" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M0,96 C150,58 300,128 470,92 C640,56 790,118 1000,80 L1000,240 L0,240 Z" fill="#E8C69F"/>
+    <path d="M0,150 C170,112 340,176 520,142 C700,110 840,160 1000,132 L1000,240 L0,240 Z" fill="#BE823C"/>
+    <path d="M0,198 C200,170 380,222 580,196 C760,174 880,206 1000,190 L1000,240 L0,240 Z" fill="#FFFFFF"/>
+  </svg>
+  <div class="inner">
+    <div class="kick">Original research  ·  24/7 Agents and the African Web</div>
+    <h1>Africa's web is open to AI agents. The gap is in the chat and the wallet.</h1>
+    <p class="lede">Across the 5,000 most visited websites of Nigeria, Kenya, South Africa, Ghana and Egypt, AI agents meet about a third as many walls as in the United States, and find a similar share of sites they can act on. The divide opens at the moment of sale: African commercial sites far more often hand the buyer to a WhatsApp chat, or take payment without cards, where agents built for web checkout do not yet reach.</p>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>1 in 14</b><span>commercial sites in the five African markets send buyers to WhatsApp or Telegram with no web checkout. In the United States: {{us_leak_n}} of {{us_comm}}.</span></div>
+    <div class="stat"><b>3 times</b><span>as many US sites are walled to AI agents, by robots.txt rules or enterprise bot defences: {{t0_us}}, against {{t0_focus}} in the five markets.</span></div>
+    <div class="stat"><b>Half</b><span>of the AI training walls in Nigeria and Kenya sit inside Cloudflare's managed block. In the United States: {{pm_us}}.</span></div>
+  </div>
+  <div class="foot">
+    <div><b>By Tom Bruno</b>  ·  {{date}}<br><span>Preregistered at osf.io/p6xet  ·  Public data only</span></div>
+    <div class="r"><a href="https://tbrunoh.github.io/">tbrunoh.github.io</a><br><a href="https://tbrunoh.github.io/{{slug}}/">tbrunoh.github.io/{{slug}}</a></div>
+  </div>
+</div>
+
+<!-- SUMMARY -->
+<section>
+  <div class="kicker">Summary</div>
+  <h2>Seven findings for anyone building agents, payments or policy for Africa</h2>
+  <p class="lead">Measured on {{n_an}} home pages in 21 countries, the gap AI agents face in Africa is not where most people look.</p>
+  <div class="findings">
+    <div class="finding"><div class="n">1</div><div>
+      <h4>African websites are more open to agents than American ones.</h4>
+      <p>{{t0_us}} of US sites are walled to AI agents, by robots.txt rules or enterprise bot defences, against {{t0_focus}} in the five African markets. Foreign sites are walled far more often than local ones.</p>
+      <p class="so"><b>For agent makers:</b> the African open web is not closed to you. It is waiting.</p></div></div>
+    <div class="finding"><div class="n">2</div><div>
+      <h4>Few sites anywhere are ready for an agent to act, and Africa is not behind.</h4>
+      <p>Sites an agent can act on are {{t3_focus}} of the ladder in the five markets and {{t3_us}} in the United States. Among local sites serving agent tasks, Egypt reaches {{r3_eg}}, the United States {{r3_us}}.</p>
+      <p class="so"><b>For everyone:</b> agent readiness is a global problem, not an African deficit.</p></div></div>
+    <div class="finding"><div class="n">3</div><div>
+      <h4>The WhatsApp Cliff is real, and it is steep.</h4>
+      <p>{{leak_focus}} of commercial sites in the five markets send buyers to WhatsApp or Telegram with no web checkout, against {{leak_us}} in the United States. India ({{leak_in}}) and Brazil ({{leak_br}}) show the same pattern.</p>
+      <p class="so"><b>For agent makers:</b> on one in 14 commercial sites the last step is a chat, so an agent that cannot use chat cannot finish those sales.</p></div></div>
+    <div class="finding"><div class="n">4</div><div>
+      <h4>The wallet gap is widest in Kenya and Ghana.</h4>
+      <p>Among sites serving a Critical User Journey with a payment rail other than chat, {{pay_ke}} in Kenya and {{pay_gh}} in Ghana accept cards, the only method documented by the agent wallets in this study, against {{pay_us}} in the United States.</p>
+      <p class="so"><b>For payment providers:</b> mobile money needs an agent credential, or agents cannot pay those merchants.</p></div></div>
+    <div class="finding"><div class="n">5</div><div>
+      <h4>A platform setting writes much of Africa's AI policy.</h4>
+      <p>{{pm_focus}} of AI training walls in the five markets sit inside Cloudflare's managed block, against {{pm_us}} in the United States.</p>
+      <p class="so"><b>For platforms:</b> defaults now carry policy weight in Africa, so they deserve plain choices.</p></div></div>
+    <div class="finding"><div class="n">6</div><div>
+      <h4>Local sites hold their ground on the tasks agents target.</h4>
+      <p>Sites for restaurant reservations, tickets, travel and groceries are not measurably more foreign than news, finance, telecoms or government sites. Ghana's {{h1_gh}} point gap does not survive the registered test.</p>
+      <p class="so"><b>For policymakers:</b> the open web is not where these markets lose ground; the data point to chat and wallets instead.</p></div></div>
+    <div class="finding"><div class="n">7</div><div>
+      <h4>Thirteen more African countries tell the same story.</h4>
+      <p>Walls stay at {{t0_cont}} of laddered sites and the WhatsApp Cliff at {{leak_cont}} of commercial sites. Card acceptance falls to {{pay_sn}} in Senegal and {{pay_ci}} in Côte d'Ivoire.</p>
+      <p class="so"><b>For investors:</b> the pattern is continental, so the fix can be too.</p></div></div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section>
+  <div class="kicker">Why this matters</div>
+  <h2>Agents are learning to shop. They learned on a web that looks like America's.</h2>
+  <p>A new class of AI agent works for people around the clock: it watches prices, books tables, renews subscriptions and pays bills. These agents act on web pages. They read structured data, follow a checkout and pay with a card token. That is how much of the US web is built.</p>
+  <p>Much of African commerce is built differently. A shop shows its goods on a page, then asks the buyer to continue on WhatsApp. Payment often runs on mobile money, sometimes arranged in the chat itself. This raises a sharp question for the next decade of the internet: will agents pass Africa by, or will Africa skip the open web, as it skipped landlines, and meet agents inside the apps where commerce already lives?</p>
+  <div class="callout"><b>The fork in one sentence.</b> The <b>Agentic Exclusion Gap</b> says the open web agents can act on barely covers African daily life, so agents will serve foreign sites. The <b>Social Leapfrog</b> says African commerce has moved to chat and mobile money, so agents must meet it there. This study measures which way five African markets lean, against India, Brazil and the United States.</div>
+  <h3>What was measured</h3>
+  <div class="cards">
+    <div class="card"><b>The frame</b><span>The top 5,000 origins of 21 countries in the Chrome UX Report, October 2026. Home pages found in the November 2026 HTTP Archive crawl, adult sites removed.</span><div class="n">{{n_an}}</div></div>
+    <div class="card"><b>The policy sweep</b><span>One request each for robots.txt and llms.txt, sent from the United States under a named research crawler, with one retry.</span><div class="n">{{robots}}</div></div>
+    <div class="card"><b>The labels and checks</b><span>Claude Haiku 5.5 labelled each site in two separate passes. Claude Opus 5.5 and DeepSeek V4.1 Flash coded a sample of 300 sites to check them.</span><div class="n">300</div></div>
+  </div>
+  <p class="small">Every site was placed on a four step ladder of agent readiness, labelled for the 12 Critical User Journeys agents are built for, and matched to the payment rails behind its checkout. No agent was run and no purchase was attempted. Hypotheses, rules and prompts were registered on the Open Science Framework before the data were read (osf.io/p6xet). Of the 105,000 frame entries, {{cov_total}} had a mobile home page in the crawl; removing {{adult}} adult sites leaves {{n_an}}, of which {{n_an_conf}} are in the eight confirmatory countries. Country intervals are bootstrap 95% intervals over 2,000 resamples of sites within each country; validation intervals are Wilson intervals.</p>
+</section>
+
+<!-- LADDER -->
+<section>
+  <div class="kicker">The ladder</div>
+  <h2>Most of the web, everywhere, is a brochure an agent can read but not use</h2>
+  <p>Each site sits on one of four rungs, defined in the table below the chart. News, betting and adult sites are left off the ladder.</p>
+  <div class="fig">
+    <div class="ft">Share of sites on each rung, by country</div>
+    <div class="fsub">Laddered origins in each country's top 5,000, November 2026</div>
+    {{leg_ladder}}
+    {{ch_ladder}}
+    <div class="fs">Tier rules are applied in order: Tier 0, then 3, then 2, then 1. Bot defences are Akamai Bot Manager, DataDome, PerimeterX and Kasada; their presence shows capability, not that agents are blocked. The US Tier 2 share, 0.1%, is too small to print.</div>
+  </div>
+  <p>Two things stand out. Tier 3 is thin everywhere: {{t3_focus}} in the five markets and {{t3_us}} in the United States. The open web is not yet built for agents to act, in Lagos or in Los Angeles. The difference sits at the two ends of the ladder: the United States walls more sites off, and the African markets push more sales into chat.</p>
+  <table class="text">
+    <tr><th>Rung</th><th>Rule</th><th>What an agent sent to buy meets</th></tr>
+    <tr><td><b>Tier 0</b> Walled</td><td>robots.txt refuses an AI agent, or enterprise bot defences are present</td><td>A stated no, or defences built to stop automated visitors</td></tr>
+    <tr><td><b>Tier 3</b> Agent-Actionable</td><td>Commerce or service structured data and a way to transact</td><td>An offer it can identify and a way to pay on the web</td></tr>
+    <tr><td><b>Tier 2</b> WhatsApp Cliff</td><td>A commercial site with no web checkout and a chat exit</td><td>A chat link where the sale continues, a step it cannot take</td></tr>
+    <tr><td><b>Tier 1</b> Brochureware</td><td>Every other laddered site</td><td>A page it can read with nothing to act on</td></tr>
+  </table>
+</section>
+
+<!-- WALLS -->
+<section>
+  <div class="kicker">Finding 1  ·  Walls</div>
+  <h2>Agents meet a third as many walls in Africa, and foreign sites are far more likely to wall them out than local ones</h2>
+  <p>{{t0_us}} of US laddered sites are walled, against {{t0_focus}} in the five markets. Across all analysed sites, robots.txt walls reach {{aw_us}} in the United States against {{aw_focus}}, and enterprise bot defences {{bot_us}} against {{bot_focus}}. Walls that name an AI agent, rather than refusing every crawler, are {{awn_focus}} of sites in the five markets and {{awn_us}} in the United States.</p>
+  <div class="fig">
+    <div class="ft">Share of laddered sites that are walled</div>
+    <div class="fsub">Tier 0: robots.txt refuses at least one AI agent, or enterprise bot management is detected</div>
+    {{leg_groups}}
+    {{ch_walls}}
+    <div class="fs">Policy walls cover ChatGPT-User, OAI-SearchBot, Claude-User, Claude-SearchBot, Claude-Agent, Meta-ExternalFetcher, Meta-WebIndexer and Google-Agent. Some agent makers say robots.txt may not bind fetches a person asks for, so a wall is read as a stated refusal.</div>
+  </div>
+  <table class="num">
+    <tr><th class="l">Walled share, laddered sites</th><th>Nigeria</th><th>Kenya</th><th>South Africa</th><th>Ghana</th><th>Egypt</th><th>US</th></tr>
+    <tr><td class="l">Foreign sites</td>{{wall_f_cells}}</tr>
+    <tr><td class="l">Local sites</td>{{wall_l_cells}}</tr>
+  </table>
+  <p>Among sites the classifier could place, {{t0_foreign}} of foreign sites are walled, close to the US level, against {{t0_local}} of local ones. A Nairobi pharmacy has not closed its door to agents. It has not yet built one they can use.</p>
+</section>
+
+<!-- WHATSAPP CLIFF -->
+<section>
+  <div class="kicker">Finding 3  ·  The WhatsApp Cliff  ·  H3 supported</div>
+  <h2>One in 14 African commercial sites sends buyers to a chat with no web checkout. In America, almost none do.</h2>
+  <p>The Dark Social Leakage Rate counts commercial or service sites that are not walled or Agent-Actionable, have no web checkout, and offer a WhatsApp or Telegram exit. Across the five markets combined, {{pool_leak_num}} of {{pool_leak_den}} commercial or service sites fall in this group ({{pool_leak}}). In the United States, {{us_leak_n}} of {{us_comm}} do.</p>
+  <div class="fig">
+    <div class="ft">Dark Social Leakage Rate, with 95% intervals</div>
+    <div class="fsub">Commercial or service sites with a chat exit and no web checkout</div>
+    {{leg_groups}}
+    {{ch_leak}}
+    <div class="fs">Higher than the United States in all five markets after Holm adjustment (registered rule: at least four). The result holds with betting sites included and with unread robots.txt counted as walls.</div>
+  </div>
+  <table class="num">
+    <tr><th class="l">Leakage rate</th><th>Nigeria</th><th>Kenya</th><th>South Africa</th><th>Ghana</th><th>Egypt</th><th>India</th><th>Brazil</th><th>US</th></tr>
+    <tr><td class="l">Local commercial sites</td>{{leak_l_cells}}</tr>
+    <tr><td class="l">Foreign commercial sites</td>{{leak_f_cells}}</tr>
+  </table>
+  <p>The cliff is sharpest among local businesses: {{leak_local}} of local commercial sites in the five markets, {{et_local_leak}} in Ethiopia. Social profile links are common everywhere ({{social_focus}} against {{social_us}} in the United States). The divide is not social media. It is the chat where the order is taken.</p>
+</section>
+
+<!-- WALLET -->
+<section>
+  <div class="kicker">Finding 4  ·  The Wallet Gap  ·  H6 supported</div>
+  <h2>Agents pay by card. In Kenya and Ghana, a quarter of paying sites do not take one.</h2>
+  <p>Every consumer agent wallet in this study whose payment method is documented pays with a card or card token. The Agent Payable Share, the share of sites serving a Critical User Journey with a payment rail other than chat that accept cards, is {{pay_ke}} in Kenya and {{pay_gh}} in Ghana against {{pay_us}} in the United States. South Africa ({{pay_za}}) is highest of the five, and India and Brazil sit between the pooled five ({{pay_pool}}) and the United States, as registered.</p>
+  <div class="fig">
+    <div class="ft">Agent Payable Share, with 95% intervals</div>
+    <div class="fsub">Sites serving a Critical User Journey with a payment rail other than payment in chat</div>
+    {{leg_groups}}
+    {{ch_pay}}
+    <div class="fs">Lower than the United States in Nigeria, Kenya, Ghana and Egypt after Holm adjustment; not in South Africa. Rails are read from home pages, where card badges show more readily than mobile money.</div>
+  </div>
+  <div class="fig">
+    <div class="ft">Sites whose only payment rail is the chat</div>
+    <div class="fsub">Share of sites serving a Critical User Journey with any rail. Payment in chat is found on {{pic_ng}} of Nigeria's laddered sites, card on {{card_ng}}.</div>
+    {{ch_chatonly}}
+  </div>
+</section>
+
+<!-- PLATFORM WALLS -->
+<section>
+  <div class="kicker">Finding 5  ·  Platform managed walls  ·  H4 supported</div>
+  <h2>In Nigeria and Kenya, Cloudflare's block holds half of all AI training walls</h2>
+  <p>An AI training wall refuses a crawler that gathers data to train models, such as GPTBot or ClaudeBot. When the wall sits between Cloudflare's managed markers, the words come from Cloudflare's dashboard, chosen by the site owner or whoever runs the site. In Nigeria {{pm_ng_n}} of {{tw_ng}} training walls sit inside that block. In the United States, {{pm_us_n}} of {{tw_us}} do.</p>
+  <div class="fig">
+    <div class="ft">Platform Managed Wall Share, with 95% intervals</div>
+    <div class="fsub">Training walls written entirely inside a Cloudflare managed block, as a share of all training walls</div>
+    {{leg_groups}}
+    {{ch_pm}}
+    <div class="fs">Each focus market has {{tw_focus_min}} to {{tw_focus_max}} sites with a training wall, above the registered minimum of 30. Higher than the United States in all five markets after Holm adjustment. Cloudflare is the only platform with fixed markers the study could identify.</div>
+  </div>
+  <p>This does not show that Cloudflare made the choice. It shows that in Africa, AI training policy is more often a setting in someone else's product than a line a site owner wrote. When Cloudflare changes the wording or crawler list of its managed block, the training policy of every site that relies on it changes too: close to 9% of the most visited sites in Nigeria and Kenya. That makes clear wording, and a clear line between training crawlers and agents acting for a person, a public interest question.</p>
+  <table class="num">
+    <tr><th class="l">Sites with an AI training wall</th><th>Nigeria</th><th>Kenya</th><th>South Africa</th><th>Ghana</th><th>Egypt</th><th>India</th><th>Brazil</th><th>US</th></tr>
+    <tr><td class="l">All training walls</td>{{tw_cells}}</tr>
+    <tr><td class="l">Inside a Cloudflare managed block</td>{{pm_cells}}</tr>
+  </table>
+</section>
+
+<!-- NOT BEHIND -->
+<section>
+  <div class="kicker">Findings 2 and 6  ·  Where the expected gap did not appear</div>
+  <h2>Three registered hypotheses expected Africa to lag. None held.</h2>
+  <p><b>Readiness (H2, not supported).</b> The study expected more local African sites serving agent tasks to sit below Tier 3 than in the United States. The opposite held. Among local sites serving at least one Critical User Journey, the Agent-Actionable share is {{r3_eg}} in Egypt, {{r3_gh}} in Ghana, {{r3_ke}} in Kenya, {{r3_za}} in South Africa and {{r3_ng}} in Nigeria, against {{r3_us}} in the United States. Because walls take precedence on the ladder, a walled US site counts as Tier 0 even if it could transact.</p>
+  <div class="fig">
+    <div class="ft">Agent-Actionable share of local sites serving a Critical User Journey, with 95% intervals</div>
+    {{leg_groups}}
+    {{ch_ready}}
+    <div class="fs">One minus the registered H2 share. The interval for the difference from the United States excludes zero for Kenya, South Africa, Ghana and Egypt, in the opposite direction to H2, and includes zero for Nigeria.</div>
+  </div>
+  <p><b>The Critical User Journey Fork (H5, not supported).</b> H5 asked whether the African gap in reach comes from the mix of tasks or from readiness within each task. Weighted reach is {{h5_gap}} points higher in the five markets than in the United States on average, so there is no gap to split and H5 is not supported. The readiness component favours the five markets by 0.5 to 5.8 points; the composition component runs from 1.0 point in their favour to 0.3 points against. Imputed cells account for 1% to 20% of the gap, and with raw values the gap is 0.04 to 6.0 points in the five markets' favour. Without the three journeys hardest to automate, the mean gap is 3.1 points in their favour.</p>
+  <p><b>The Sovereign Web Split (H1, not supported).</b> The study expected the tasks agents target first, restaurant reservations, event tickets, travel booking and groceries, to be more foreign than news, banking, telecoms and government. They are not measurably more foreign: in four of the five markets the local shares of the two groups are close, and Ghana's {{h1_gh}} point gap has a Holm adjusted p value of {{h1_gh_p}}. What separates the markets is the step after the page: the chat and the wallet.</p>
+</section>
+
+<!-- OWNERSHIP CHECK -->
+<section>
+  <div class="kicker">A second read of ownership  ·  Exploratory, added after review</div>
+  <h2>Counting public signs of a local base leaves the wall and chat contrasts intact, though most sites the model could not place carry no such sign</h2>
+  <p>The registered labels judged ownership from a site's address, country, title, description, headings, structured data and technologies, without deciding on the domain ending alone, and the model left {{unk_focus}} of laddered sites unknown. This post hoc check reads the full home page HTML for four public signs of a local base: the country's domain ending, a phone number with its dialling code, a structured data address in the country, or its currency. A sign is not proof of ownership.</p>
+  <table class="num">
+    <tr><th class="l">Sites with a sign of a local base</th><th>Nigeria</th><th>Kenya</th><th>South Africa</th><th>Ghana</th><th>Egypt</th><th>US</th></tr>
+    {{own_rows}}
+    <tr class="grp"><td colspan="7">Share of laddered sites with unknown ownership</td></tr>
+    {{own_rows2}}
+    <tr class="grp"><td colspan="7">Unknown sites with a sign counted as local, an upper bound on local ownership</td></tr>
+    {{own_rows3}}
+  </table>
+  <p>In the five markets the signs appear on {{ev_loc}} of sites the model called local, {{ev_for}} of those it called foreign and {{ev_unk}} of those it left unknown, so most unknown sites lack the signs most local sites carry, though that cannot show they are foreign. The country domain makes up {{cc_share}} of the signs on unknown sites and appears on up to {{f_cc_max}} of foreign sites (South Africa), so counting signed sites as local overstates local ownership. Under that rule the unknown share falls to {{unk_after}}, and the contrasts hold: local sites are walled {{wl_after}} of the time against {{wf_after}} for foreign sites, and their chat leakage is {{lk_after}} against {{lkf_after}}. On the registered H1 groups, the agent canon journeys are no more foreign than the comparison group in four markets; in Ghana the gap is {{gh_gap2}} points on {{gh_n}} sites, untested, against {{gh_reg}} points, not significant, with the registered labels.</p>
+  <p class="small">In the United States the signs do not separate the groups ({{us_ev_l}} of local and {{us_ev_f}} of foreign sites): .us is rarely used and dollar prices appear on global sites, so the US column is shown for completeness. The check uses the same HTML, was added on {{date}} after an independent review of the draft, and changes no registered result.</p>
+</section>
+
+<!-- FORK MAP -->
+<section>
+  <div class="kicker">The Agentic Fork Map  ·  Exploratory</div>
+  <h2>Each agent task in each country, placed by agent readiness and chat exits</h2>
+  <p>Each dot is one Critical User Journey in one country with at least 10 sites serving it ({{n_cells}} cells). Across the page it moves with reach, the share of those sites that are Agent-Actionable. Up the page it moves with the share that has a chat exit. The dashed lines are the medians across all cells ({{fm_reach}} reach, {{fm_chat}} chat), so the quadrants are relative positions, not absolute states. Dot size shows how much of a country's task mix the cell holds.</p>
+  <div class="fig">
+    {{leg_groups}}
+    {{ch_scatter}}
+  </div>
+  <p class="small">Horizontal axis on a square root scale. Each country's position is summed up in the Fork Index on the next page. Thin cells, listed and not placed: {{thin_list}}.</p>
+</section>
+
+<section>
+  <div class="kicker">The Fork Index  ·  Exploratory</div>
+  <h2>Egypt and Brazil are contested ground, and Nigeria leans furthest toward the Social Leapfrog</h2>
+  <p>The Fork Index adds up each country's Critical User Journey mix by quadrant, so the parts sum to one. It shows how much of what a country's most visited sites offer sits where agents can act, where they would need chat, or where they find neither.</p>
+  <div class="fig">
+    <div class="ft">The Fork Index: each country's task mix by quadrant</div>
+    {{leg_fork}}
+    {{ch_fork}}
+    <div class="fs">Weights are each Critical User Journey's share of all site and journey pairs in the country, a proxy for what the most visited sites serve, not surveyed demand. Thin cells have fewer than 10 sites.</div>
+  </div>
+  <p>The US task mix falls {{fi_us_ex}} in Agentic Exclusion and {{fi_us_open}} in the Open Agent Economy, with almost no chat. Egypt ({{fi_eg_con}}) and Brazil ({{fi_br_con}}) are mostly Contested: both agent readiness and chat exits sit at or above the median. Nigeria is the clearest Social Leapfrog case among the five, with {{fi_ng_sl}} of its mix there and {{fi_ng_ex}} in Agentic Exclusion. Kenya ({{fi_ke_open}}) and Ghana ({{fi_gh_open}}) show large Open Agent Economy shares, but these rest mostly on one cell, forms, budgets and subscriptions, whose reach sits on the median line; a small change would move it.</p>
+  <h3>The four quadrants</h3>
+  <table class="text">
+    <tr><td><b>Open Agent Economy</b></td><td>Reach at or above the median, chat exits below it. Agents can act on the web.</td></tr>
+    <tr><td><b>Contested</b></td><td>Both at or above the median. The web and the chat compete for the same sale.</td></tr>
+    <tr><td><b>Social Leapfrog</b></td><td>Reach below the median, chat exits at or above it. The sale has moved to chat.</td></tr>
+    <tr><td><b>Agentic Exclusion</b></td><td>Both below the median. Neither the web nor a chat link offers agents a way in.</td></tr>
+  </table>
+</section>
+
+<!-- CONTINENT -->
+<section>
+  <div class="kicker">Continental check  ·  13 more countries</div>
+  <h2>The pattern holds across the continent, and the wallet gap is deepest in Senegal and Côte d'Ivoire</h2>
+  <p>The same measures in 13 further African countries, registered as a continental check. Walls stay low, Tier 3 stays thin, and the WhatsApp Cliff appears everywhere. Card acceptance is lowest in Senegal, Côte d'Ivoire and Uganda, three of the four countries where mobile money rails are detected most often.</p>
+  <table class="num">
+    <tr><th class="l">Country</th><th>Sites</th><th>Walled</th><th>Agent-<br>Actionable</th><th>Chat<br>leakage</th><th>Agent<br>payable</th><th>Platform<br>managed walls</th></tr>
+    <tr class="grp"><td colspan="7">Confirmatory set</td></tr>
+    {{conf_rows}}
+    <tr class="grp"><td colspan="7">Continental check, ranked by chat leakage</td></tr>
+    {{cont_rows}}
+  </table>
+  <p class="small">Walled and Agent-Actionable are shares of laddered sites. Chat leakage is the Dark Social Leakage Rate. Agent payable is the share of sites with a non chat payment rail that accept cards. Platform managed walls is the share of AI training walls inside a Cloudflare managed block. Continental figures are descriptive and carry no test.</p>
+</section>
+
+<!-- WHAT SHOULD CHANGE -->
+<section>
+  <div class="kicker">What should change</div>
+  <h2>The open web is not the bottleneck. The chat and the wallet are.</h2>
+  <p class="lead">If agents are to serve Africa, they must finish the job where African commerce finishes it. That shifts the work from site owners to the companies that build agents, wallets and platforms.</p>
+  <div class="two tight">
+    <div>
+      <h3>Agent makers</h3>
+      <p>Treat the chat handoff as a first class step. An agent that can read a catalog but cannot continue on WhatsApp will stop at the WhatsApp Cliff on one in 14 commercial sites in the five markets. Launch markets and supported tasks should follow where demand is, not only where card checkout is.</p>
+      <h3>Payment providers and mobile money operators</h3>
+      <p>Card tokens reach agents today; mobile money does not. A delegated, revocable agent credential for mobile money wallets would reach paying sites that do not take cards: {{noncard_range}} of them in Kenya, Ghana, Uganda, Côte d'Ivoire and Senegal.</p>
+      <h3>Messaging platforms</h3>
+      <p>On one in 14 commercial sites in the five markets, the chat is where the order continues. Business messaging that an agent can use with the person's consent, with a catalog and a payment step, would turn the cliff into a channel.</p>
+    </div>
+    <div>
+      <h3>Infrastructure platforms</h3>
+      <p>Defaults now carry policy weight. When half of a country's AI training walls sit in one managed block, the choices behind it should be plain, and training crawlers should be separated clearly from agents acting for a person.</p>
+      <h3>African businesses and site builders</h3>
+      <p>African sites are open, and many already link to chat. Adding product and offer structured data, and one web payment path beside the chat, would lift a site to Agent-Actionable at low cost.</p>
+      <h3>Policymakers and researchers</h3>
+      <p>Digital sovereignty debates focus on the open web. These results point to chat platforms and wallets as the new gatekeepers of African commerce. Measuring commerce that lives off the web is the next research task.</p>
+    </div>
+  </div>
+  <div class="callout"><b>The Social Leapfrog is a choice, not a forecast.</b> African sites are already open to agents. Whether agents serve African buyers now depends on decisions by three kinds of company more than on millions of site owners: who lets agents into business chat, who gives agents a mobile money credential, and who sets the defaults that write AI policy.</div>
+</section>
+
+<!-- SCORECARD -->
+<section>
+  <div class="kicker">Scorecard</div>
+  <h2>Five of eight registered tests hold; the three that failed changed the story</h2>
+  <table>
+    <tr><th>#</th><th>Hypothesis in brief</th><th>Result</th><th>Verdict</th></tr>
+    <tr><td>H1</td><td>Agent canon journeys are more foreign than news, finance, telecoms and government, more so than in the US</td><td>Gaps near zero in four markets; Ghana {{h1_gh}} points, not significant</td><td>{{vH1}}</td></tr>
+    <tr><td>H2</td><td>More local journey sites sit below Tier 3 than in the US</td><td>The reverse: Agent-Actionable share {{r3_ng}} to {{r3_eg}} against {{r3_us}}</td><td>{{vH2}}</td></tr>
+    <tr><td>H3</td><td>The Dark Social Leakage Rate is higher than in the US</td><td>{{leak_focus}} against {{leak_us}}; all five markets</td><td>{{vH3}}</td></tr>
+    <tr><td>H4</td><td>The Platform Managed Wall Share is higher than in the US</td><td>{{pm_focus}} against {{pm_us}}; all five markets</td><td>{{vH4}}</td></tr>
+    <tr><td>H5</td><td>Most of the reach gap with the US comes from the task mix</td><td>No gap: weighted reach is {{h5_gap}} points higher in the five</td><td>{{vH5}}</td></tr>
+    <tr><td>H6a</td><td>The Agent Payable Share is lower than in the US</td><td>Four of five markets; not South Africa</td><td>{{vH6a}}</td></tr>
+    <tr><td>H6b</td><td>South Africa has the highest Agent Payable Share of the five</td><td>{{pay_za}}, significant against each other market</td><td>{{vH6b}}</td></tr>
+    <tr><td>H6c</td><td>India and Brazil lie between the pooled five and the US</td><td>{{pay_in}} and {{pay_br}}, between {{pay_pool}} and {{pay_us}}</td><td>{{vH6c}}</td></tr>
+  </table>
+  <p class="small">Directional tests use one sided bootstrap p values, Holm adjusted across the five focus markets (across the four comparisons for H6b). A hypothesis tested in each market is supported when it holds in at least four of five. Every verdict is unchanged in three registered sensitivity analyses: betting sites included, unread robots.txt counted as walls, and unknown ownership counted as foreign. Error corrected estimates for H2 and H3 equal the primary ones, because both coders confirmed every classifier call on those outcomes; the correction rests on few sampled Tier 2 and Tier 3 sites (6 and 3).</p>
+</section>
+
+<section>
+  <div class="kicker">Validation</div>
+  <h2>Two independent models checked a sample of sites; the tiers hold, the journeys are weaker</h2>
+  <p>Claude Opus 5.5 and DeepSeek V4.1 Flash coded a stratified sample of 300 sites without seeing the classifier's labels; both coded 299, as one Claude Opus 5.5 response could not be parsed. A value enters the reference only where both coders agree. The classifier agrees with that reference on the tier of {{v_tier}} of sites (95% interval {{v_tier_lo}} to {{v_tier_hi}}, {{v_tier_n}} sites), and on the chat exit of {{v_chat}}.</p>
+  <table class="num">
+    <tr><th class="l">Label</th><th>Agreement</th><th>95% interval</th><th>Reference sites</th><th>Coders disagree</th></tr>
+    {{val_rows}}
+  </table>
+
+  <h3>The weakest labels are the journeys</h3>
+  <p>Precision for {{v_warn}} of the 12 Critical User Journeys falls below the registered 0.80 warning line, on small numbers of sampled sites. No journey was merged or dropped, as registered. This weakens H1, H2, H5, H6 and the Fork Map, which depend on journey labels. H3 depends on the business model label, which agrees {{v_bm}} of the time. H4 rests on robots.txt rules alone.</p>
+  <table class="num">
+    <tr><th class="l">Critical User Journey</th><th>Precision</th><th>Sites the model assigned</th><th>Recall</th><th></th></tr>
+    {{jour_rows}}
+  </table>
+</section>
+
+<section>
+  <div class="kicker">Integrity and limits</div>
+  <h2>How the study was run, where it departed from plan, and what it cannot claim</h2>
+  <div class="tight">
+  <h3>Departures from the registration</h3>
+  <ul>
+    <li><b>Second coder.</b> GPT-6.2 Astra could not be run because the OpenAI account had no credit; DeepSeek V4.1 Flash on Vertex AI took its place. Claude Opus 5.5 coded 146 sites in a first run and 154 in a batch.</li>
+    <li><b>Order of steps.</b> The confirmatory tests were computed before validation finished, against the registered order. Validation feeds only the error corrected estimates for H2 and H3, which did not move.</li>
+    <li><b>Validation input.</b> Home page HTML given to the coders was cut at 600,000 characters for 34 sites.</li>
+    <li><b>Policy sweep.</b> A first pass failed on name lookups at high concurrency and was rerun at lower concurrency. The retry of {{retried}} refused, unreachable or server error origins ran the same day rather than at least 24 hours later. It recovered {{rec_ok}} files and {{rec_abs}} confirmed absences; {{excl_pol}} of {{robots}} swept origins ({{excl_pol_p}}) still failed and were left out of policy measures, as registered.</li>
+    <li><b>Classifier runs.</b> The first labelling pass was rerun after a field path error left structured data types empty. The registered retry for invalid journey labels was run and a stalled batch resubmitted; a prompt field was renamed with no change in meaning.</li>
+    <li><b>Ownership check.</b> An exploratory second read of ownership (page 10) was added after an independent review.</li>
+    <li><b>Budget control.</b> Queries were gated by dry run estimates, not a maximum bytes billed setting. Total spend was $53.92, plus about $0.22 for the ownership check, within the $100 cap.</li>
+    <li><b>Not in this release.</b> The desktop view, the Agent View Gap, the logistic model, change measures, Cart Functionality precision, redirect flags, per label error correction, the remaining sensitivity analyses, the Similarweb check and the flagship sites viewed by hand will follow.</li>
+  </ul>
+  <h3>Limits</h3>
+  <ul>
+    <li>Signals come from home pages only. Product, payment and chat signals often sit deeper; card badges show on home pages more readily than mobile money.</li>
+    <li>Bot defences show capability, not blocking: HTTP Archive's crawler fetched every analysed page.</li>
+    <li>The coders are language models, not people; Claude Opus 5.5 shares a developer with the classifier. Both saw the detection lists and technologies the classifier used, so agreement on detected inputs is partly mechanical.</li>
+    <li>The classifier could not tell local from foreign for {{unk_focus}} of laddered sites in the five markets ({{unk_us}} in the United States); a second read of ownership (page 10) shows the wall and chat contrasts hold. The journey pass left {{unlab_range}} sites per country unlabelled.</li>
+    <li>The top 5,000 sites by Chrome visits describe what people visit on the web, not commerce that lives in apps. The study measures the doorway, not the room behind it.</li>
+  </ul>
+  <h3>Conflicts and funding</h3>
+  <p>The author works at Google. This is personal research with public data and public models only; it uses no Google internal data and was not commissioned by Google. Queries ran in a Google Cloud project of the author's company, Korext, which is not a subject of the study, and the author paid all costs. Apart from his employment and equity compensation at Google and his ownership of Korext, he holds no financial interest in any company named in this report.</p>
+  </div>
+</section>
+
+<!-- APPENDIX -->
+<section>
+  <div class="kicker">Appendix</div>
+  <h2>Country measures and how to reproduce them</h2>
+  <table class="num">
+    <tr><th class="l">Country</th><th>Sites</th><th>Laddered</th><th>Local</th><th>Chat exit</th><th>Social link</th><th>llms.txt</th><th>No robots<br>reading</th></tr>
+    {{app_rows}}
+  </table>
+  <p class="small">Sites: analysable origins, adult sites removed. Local: share of sites labelled local, unknown left out. Chat exit and social link: shares of laddered sites. llms.txt: a non HTML file answered at /llms.txt. No robots reading: share of analysed sites whose robots.txt was refused, unreachable or a server error after the retry.</p>
+  <div class="two tight">
+    <div>
+      <h3>Data and code</h3>
+      <p>Inputs are public: the Chrome UX Report and HTTP Archive tables in BigQuery, and the policy sweep. The registration, detection lists, prompts, queries, scripts, aggregate results and the site level data are published with this report.</p>
+    </div>
+    <div>
+      <h3>The crawler</h3>
+      <p>The sweep identified itself as AgentsAfricaStudy/1.0 with a link to the registration, and made one request per file per origin.</p>
+    </div>
+  </div>
+  <div class="cite">Cite as: Tom Bruno (2026). 24/7 Agents and the African Web: The Agentic Exclusion Gap or the Social Leapfrog. tbrunoh.github.io/{{slug}}. Preregistration: osf.io/p6xet. © Tom Bruno 2026. Text and figures under CC BY 4.0; code under Apache 2.0.</div>
+</section>
+
+</body>
+</html>

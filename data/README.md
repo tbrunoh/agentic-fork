@@ -1,6 +1,6 @@
 # Site level data: 24/7 Agents and the African Web
 
-Tom Bruno (2026). Site level data for 24/7 Agents and the African Web: The Agentic Exclusion Gap or the Social Leapfrog. Report: https://tbrunoh.github.io/agentic-fork/ · Code: https://github.com/tbrunoh/agentic-fork · Preregistration: https://osf.io/p6xet
+Tom Bruno (2026). Site level data for 24/7 Agents and the African Web: The Agentic Exclusion Gap or the Social Leapfrog. doi:10.5281/zenodo.24659288 · Report: https://tbrunoh.github.io/agentic-fork/ · Code: https://github.com/tbrunoh/agentic-fork · Preregistration: https://osf.io/p6xet
 
 These files hold one record per site, policy check, ownership check and validation call behind every number in the report. All files are gzipped JSON Lines (one JSON object per line) unless noted. Origins are public websites taken from the Chrome UX Report, October 2026, matched to home pages in the November 2026 HTTP Archive mobile crawl.
 

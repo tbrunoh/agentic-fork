@@ -4,6 +4,8 @@
 
 **The Agentic Exclusion Gap or the Social Leapfrog.** Africa's web is open to AI agents. The gap is in the chat and the wallet.
 
+The 24/7 agents are the AI agents that keep working when their owner is away, booking, buying and paying on a person's behalf: Google's Tasks in Gemini, Meta's Muse, OpenAI's dots, Anthropic's Claude Duet and SpaceXSI's Grok Bot, all launched in 2026. None names an African launch market: all five reach African users only through paid plans or not at all, while Meta offers its Business Agent, free to start, to businesses worldwide on WhatsApp. This study runs none of them; it measures what they would meet on the web.
+
 Original research by [Tom Bruno](https://tbrunoh.github.io/), 29 November 2026. Read the report: [paper/24-7-Agents-African-Web.pdf](paper/24-7-Agents-African-Web.pdf) or the [web version](https://tbrunoh.github.io/agentic-fork/). Preregistered on the Open Science Framework: [osf.io/p6xet](https://osf.io/p6xet).
 
 ## Findings

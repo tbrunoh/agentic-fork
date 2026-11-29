@@ -17,7 +17,7 @@ SHORT = "24/7 Agents and the African Web"
 DESC = ("On the top 5,000 websites of Nigeria, Kenya, South Africa, Ghana and Egypt, one commercial site in 14 sends buyers to WhatsApp or Telegram with no web checkout; in the United States, 2 of 1,885 do. "
         "Fewer sites there refuse AI agents than in the United States; the sale, with its chat and payment, is where 24/7 agents would stop.")
 PUB = "2026-11-29T10:30:00-08:00"
-MOD = "2026-11-29T16:30:00-08:00"
+MOD = "2026-11-29T15:40:00-08:00"
 
 
 def fig(title, svg, note="", legend=""):

@@ -5,7 +5,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import build as B
 T = B.T
-SITE = os.environ.get("SITE", os.path.join(HERE, "..", "site"))
+SITE = "/home/claude/publish/ghsite/repo"
 OUT = f"{SITE}/agentic-fork"
 os.makedirs(OUT, exist_ok=True)
 URL = "https://tbrunoh.github.io/agentic-fork/"
@@ -14,9 +14,10 @@ import subprocess
 PAGES = next(l.split()[-1] for l in subprocess.run(["pdfinfo", os.path.join(HERE, PDF)], capture_output=True, text=True).stdout.splitlines() if l.startswith("Pages:"))
 TITLE = "24/7 Agents and the African Web: Africa's web is open to AI agents; the gap is in the chat and the wallet"
 SHORT = "24/7 Agents and the African Web"
-DESC = (f"Across the top 5,000 websites of Nigeria, Kenya, South Africa, Ghana and Egypt, AI agents meet about a third as many walls as in the "
+DESC = (f"Where 24/7 AI agents such as Tasks in Gemini, Muse, dots, Claude Duet and Grok Bot stand on the African web. Across the top 5,000 websites of Nigeria, Kenya, South Africa, Ghana and Egypt, they meet about a third as many walls as in the "
         f"United States and a similar share of sites they can act on. One in 14 commercial sites sends buyers to WhatsApp or Telegram with no web checkout.")
-PUB = "2026-11-29T12:00:00-08:00"
+PUB = "2026-11-29T10:30:00-08:00"
+MOD = "2026-11-29T13:15:00-08:00"
 
 
 def fig(title, svg, note="", legend=""):
@@ -33,9 +34,22 @@ cards = f"""
 </div>"""
 
 body = f"""
-<p>AI agents that work around the clock now book, buy and pay for people. They act on web pages: they read structured data, follow a checkout and pay with a card token. Much of African commerce works differently. A shop shows its goods on a page, then asks the buyer to continue on WhatsApp, and payment often runs on mobile money. This study measured where five African markets stand at that fork, against India, Brazil and the United States, on {T['n_an']} home pages in 21 countries, with hypotheses registered before the data were read.</p>
+<p>AI agents that work around the clock now book, buy and pay for people: Google's Tasks in Gemini, Meta's Muse, OpenAI's dots, Anthropic's Claude Duet and SpaceXSI's Grok Bot all launched in 2026. They act on web pages: they read structured data, follow a checkout and pay with a card token. Much of African commerce works differently. A shop shows its goods on a page, then asks the buyer to continue on WhatsApp, and payment often runs on mobile money. This study measured where five African markets stand at that fork, against India, Brazil and the United States, on {T['n_an']} home pages in 21 countries, with hypotheses registered before the data were read.</p>
 <p><a class="rb-btn" href="/agentic-fork/{PDF}">Read the full report (PDF, {PAGES} pages)</a> <a class="rb-btn ghost" href="https://github.com/tbrunoh/agentic-fork">Data and code on GitHub</a> <a class="rb-btn ghost" href="https://osf.io/p6xet">Preregistration</a></p>
 {cards}
+<h2>No 24/7 agent for shoppers names an African launch market. In Nairobi, the merchant's agent is free to start; the shopper's is paid or out of reach.</h2>
+<p>This study is about the AI agents that keep working when their owner is away: they place calls, book, buy and pay on a person's behalf. Five launched for people in 2026, and none names an African country as a launch market. Tasks in Gemini is free in six countries; in Kenya it needs a Google AI Pro or Ultra plan, it is not offered in Nigeria, and its calls and payments work only in the United States. Muse is live in seven countries and the Claude Duet preview in five, none of them in Africa. OpenAI's dots and SpaceXSI's Grok Bot come with paid plans. Meanwhile Meta offers its Business Agent, free to start, to businesses worldwide on WhatsApp.</p>
+<style>.rb-tablewrap{{overflow-x:auto;margin:14px 0 22px}}.rb-table{{width:100%;min-width:620px;border-collapse:collapse;font-size:15px;line-height:1.45}}.rb-table th{{text-align:left;font-weight:600;color:var(--basalt);border-bottom:2px solid var(--line);padding:8px 10px;vertical-align:bottom}}.rb-table td{{border-bottom:1px solid var(--line);padding:8px 10px;color:var(--basalt);vertical-align:top}}</style>
+<div class="rb-tablewrap"><table class="rb-table">
+<tr><th>Agent and maker</th><th>Launched</th><th>What it does</th><th>Where people can use it</th></tr>
+<tr><td><b>Tasks in Gemini</b>, Google</td><td>Testers, May 2026; free, 17 November</td><td>Calls businesses, books appointments and completes purchases with Google Pay</td><td>Free in the US, Canada, Japan, South Korea, Australia and India; with a Google AI Pro or Ultra plan in most other countries, including Kenya, but not Nigeria, the EEA, Switzerland or the UK; calls and payments in the US only</td></tr>
+<tr><td><b>Grok Bot</b>, SpaceXSI, formerly xAI</td><td>Beta, 11 August 2026; 1.0, 11 November</td><td>A team of always-on Bots that share a cloud computer of their own, sign in to apps and run work</td><td>Paid Premium, Super and Ultra plans, and plans for teams</td></tr>
+<tr><td><b>Muse</b>, Meta</td><td>8 September 2026</td><td>Errands, shopping, bookings and email, in its own app or in WhatsApp</td><td>US, Canada, Japan, Singapore, Mexico, Australia and the UK</td></tr>
+<tr><td><b>dots</b>, OpenAI</td><td>29 September 2026</td><td>Agents with their own cloud computer and browser, working across more than 4,000 apps</td><td>ChatGPT Pro, Business and Enterprise plans, with a limited test on Plus; Pro not offered in the EEA, Switzerland or the UK</td></tr>
+<tr><td><b>Claude Duet</b>, Anthropic</td><td>Research preview, 21 October 2026</td><td>Watches connected apps and works in the background; asks before it sends, spends, signs or deletes</td><td>Waitlist for Pro, Max and Ultra subscribers in the US, Brazil, India, Indonesia and Japan</td></tr>
+<tr><td><b>Meta Business Agent</b>, Meta, for businesses</td><td>Worldwide, 3 June 2026</td><td>Answers customers, recommends products and closes sales for the business inside WhatsApp, Messenger and Instagram</td><td>Businesses worldwide, free to start; billed per token on the WhatsApp Business Platform from 1 August</td></tr>
+</table></div>
+<p class="rb-fs">Sources, checked 29 November 2026: Google's Tasks in Gemini post (17 November 2026) and Gemini Help; Meta's Muse announcements for the US, Canada, Japan, Singapore, Mexico, Australia and the UK; SpaceXSI's Grok Bot posts (11 August and 11 November 2026) and The X Subscription announcement (12 October 2026); OpenAI's dots launch (29 September 2026) and Help Center; Anthropic's Claude Duet preview (21 October 2026) and its 25 November expansion; Meta's Business Agent announcement (3 June 2026) and WhatsApp Business Platform pricing. This study runs none of these agents; it measures what they would meet on the web.</p>
 <h2>Most of the web, everywhere, is a brochure an agent can read but not use</h2>
 <p>Every site sits on one rung of a four step ladder. Tier 0 is walled: robots.txt refuses an AI agent, or enterprise bot defences are present. Tier 3 is Agent-Actionable: commerce or service structured data and a way to transact. Tier 2 is the WhatsApp Cliff: a commercial site with no web checkout and a chat exit. Tier 1 is everything else. Tier 3 is thin everywhere: {T['t3_focus']} in the five markets and {T['t3_us']} in the United States.</p>
 {fig("Share of sites on each rung, by country", T['ch_ladder'], "Laddered origins in each country's top 5,000 in the Chrome UX Report, November 2026 HTTP Archive crawl. News, betting and adult sites are left off the ladder.", T['leg_ladder'])}
@@ -64,22 +78,23 @@ body = f"""
 <h2>About this study</h2>
 <p>This is personal research by Tom Bruno using public data and public models only: the Chrome UX Report and HTTP Archive in BigQuery, and a robots.txt and llms.txt sweep of {T['robots']} origins. No Google internal data was used and no agent was run. Hypotheses, tier rules, detection lists and prompts were registered on the Open Science Framework before the analysis.</p>
 <p id="crawler"><b>The crawler.</b> If your logs show the user agent <code>AgentsAfricaStudy/1.0 (+https://osf.io/p6xet)</code>, it came from this study. It requested /robots.txt and /llms.txt once per origin from the United States in late November 2026, with one retry for refused, unreachable or server error responses, and it is not running now. Questions about the crawler: <a class="contact-btn" href="mailto:maintainers@korext.com">Contact</a></p>
-<p class="rb-cite">Cite as: Tom Bruno (2026). 24/7 Agents and the African Web: The Agentic Exclusion Gap or the Social Leapfrog. https://tbrunoh.github.io/agentic-fork/. Preregistration: <a href="https://osf.io/p6xet">osf.io/p6xet</a>.</p>
+<p class="rb-cite">Cite as: Tom Bruno (2026). 24/7 Agents and the African Web: The Agentic Exclusion Gap or the Social Leapfrog. https://tbrunoh.github.io/agentic-fork/. Data and code: <a href="https://doi.org/10.5281/zenodo.24659288">doi:10.5281/zenodo.24659288</a>. Preregistration: <a href="https://osf.io/p6xet">osf.io/p6xet</a>.</p>
 """
 
 wc = len(re.sub(r"<[^>]+>", " ", re.sub(r"<svg.*?</svg>", " ", body, flags=re.S)).split())
 jsonld = {"@context": "https://schema.org", "@graph": [
     {"@type": "ScholarlyArticle", "@id": URL + "#article", "headline": TITLE, "description": DESC, "url": URL, "mainEntityOfPage": URL,
-     "image": {"@type": "ImageObject", "url": URL + "og.png", "width": 1200, "height": 630}, "datePublished": PUB, "dateModified": PUB,
+     "image": {"@type": "ImageObject", "url": URL + "og.png", "width": 1200, "height": 630}, "datePublished": PUB, "dateModified": MOD,
      "inLanguage": "en-US", "wordCount": wc, "isAccessibleForFree": True, "license": "https://creativecommons.org/licenses/by/4.0/",
-     "keywords": "AI agents, agentic commerce, African web, WhatsApp, mobile money, robots.txt, Cloudflare, HTTP Archive, Chrome UX Report, Critical User Journey, preregistration",
+     "keywords": "24/7 agents, AI agents, Tasks in Gemini, Meta Muse, OpenAI dots, Claude Duet, Grok Bot, Meta Business Agent, agentic commerce, African web, WhatsApp, mobile money, robots.txt, Cloudflare, HTTP Archive, Chrome UX Report, Critical User Journey, preregistration",
      "author": {"@id": "https://tbrunoh.github.io/#person"}, "publisher": {"@id": "https://tbrunoh.github.io/#person"},
      "isPartOf": {"@id": "https://tbrunoh.github.io/writing/#blog"},
      "encoding": {"@type": "MediaObject", "contentUrl": URL + PDF, "encodingFormat": "application/pdf"},
+     "mentions": [{"@type": "SoftwareApplication", "name": "Tasks in Gemini", "applicationCategory": "AI agent", "creator": {"@type": "Organization", "name": "Google"}}, {"@type": "SoftwareApplication", "name": "Muse", "applicationCategory": "AI agent", "creator": {"@type": "Organization", "name": "Meta"}}, {"@type": "SoftwareApplication", "name": "dots", "applicationCategory": "AI agent", "creator": {"@type": "Organization", "name": "OpenAI"}}, {"@type": "SoftwareApplication", "name": "Claude Duet", "applicationCategory": "AI agent", "creator": {"@type": "Organization", "name": "Anthropic"}}, {"@type": "SoftwareApplication", "name": "Grok Bot", "applicationCategory": "AI agent", "creator": {"@type": "Organization", "name": "SpaceXSI"}}, {"@type": "SoftwareApplication", "name": "Meta Business Agent", "applicationCategory": "AI agent", "creator": {"@type": "Organization", "name": "Meta"}}],
      "isBasedOn": ["https://httparchive.org/", "https://developer.chrome.com/docs/crux", "https://osf.io/p6xet"],
      "breadcrumb": {"@id": URL + "#breadcrumb"}},
     {"@type": "Dataset", "@id": "https://github.com/tbrunoh/agentic-fork#dataset", "name": "24/7 Agents and the African Web: site level data, results and code",
-     "description": "Site level data, aggregate results, validation scores, detection lists, prompts and code for the study.", "url": "https://github.com/tbrunoh/agentic-fork",
+     "description": "Site level data, aggregate results, validation scores, detection lists, prompts and code for the study.", "url": "https://github.com/tbrunoh/agentic-fork", "identifier": "https://doi.org/10.5281/zenodo.24659288",
      "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@id": "https://tbrunoh.github.io/#person"}, "isAccessibleForFree": True},
     {"@type": "BreadcrumbList", "@id": URL + "#breadcrumb", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Tom Bruno", "item": "https://tbrunoh.github.io/"},
@@ -130,6 +145,7 @@ page = f"""<!DOCTYPE html>
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{SHORT}">
 <meta property="article:published_time" content="{PUB}">
+<meta property="article:modified_time" content="{MOD}">
 <meta property="article:author" content="https://tbrunoh.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{e(TITLE)}">

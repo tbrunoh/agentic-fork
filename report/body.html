@@ -28,7 +28,7 @@
 <section>
   <div class="kicker">Summary</div>
   <h2>Seven findings for anyone building agents, payments or policy for Africa</h2>
-  <p class="lead">Measured on {{n_an}} home pages in 21 countries, the gap AI agents face in Africa is not where most people look.</p>
+  <p class="lead">Measured on {{n_an}} home pages in 21 countries, the gap that 24/7 AI agents such as Tasks in Gemini, Meta's Muse, OpenAI's dots, Claude Duet and Grok Bot face in Africa is not where most people look.</p>
   <div class="findings">
     <div class="finding"><div class="n">1</div><div>
       <h4>African websites are more open to agents than American ones.</h4>
@@ -65,7 +65,7 @@
 <section>
   <div class="kicker">Why this matters</div>
   <h2>Agents are learning to shop. They learned on a web that looks like America's.</h2>
-  <p>A new class of AI agent works for people around the clock: it watches prices, books tables, renews subscriptions and pays bills. These agents act on web pages. They read structured data, follow a checkout and pay with a card token. That is how much of the US web is built.</p>
+  <p>A new class of AI agent works for people around the clock: it watches prices, books tables, renews subscriptions and pays bills. Google, Meta, OpenAI, Anthropic and SpaceXSI all launched one in 2026; the next page names them. These agents act on web pages. They read structured data, follow a checkout and pay with a card token. That is how much of the US web is built.</p>
   <p>Much of African commerce is built differently. A shop shows its goods on a page, then asks the buyer to continue on WhatsApp. Payment often runs on mobile money, sometimes arranged in the chat itself. This raises a sharp question for the next decade of the internet: will agents pass Africa by, or will Africa skip the open web, as it skipped landlines, and meet agents inside the apps where commerce already lives?</p>
   <div class="callout"><b>The fork in one sentence.</b> The <b>Agentic Exclusion Gap</b> says the open web agents can act on barely covers African daily life, so agents will serve foreign sites. The <b>Social Leapfrog</b> says African commerce has moved to chat and mobile money, so agents must meet it there. This study measures which way five African markets lean, against India, Brazil and the United States.</div>
   <h3>What was measured</h3>
@@ -75,6 +75,25 @@
     <div class="card"><b>The labels and checks</b><span>Claude Haiku 5.5 labelled each site in two separate passes. Claude Opus 5.5 and DeepSeek V4.1 Flash coded a sample of 300 sites to check them.</span><div class="n">300</div></div>
   </div>
   <p class="small">Every site was placed on a four step ladder of agent readiness, labelled for the 12 Critical User Journeys agents are built for, and matched to the payment rails behind its checkout. No agent was run and no purchase was attempted. Hypotheses, rules and prompts were registered on the Open Science Framework before the data were read (osf.io/p6xet). Of the 105,000 frame entries, {{cov_total}} had a mobile home page in the crawl; removing {{adult}} adult sites leaves {{n_an}}, of which {{n_an_conf}} are in the eight confirmatory countries. Country intervals are bootstrap 95% intervals over 2,000 resamples of sites within each country; validation intervals are Wilson intervals.</p>
+</section>
+
+<!-- AGENTS -->
+<section>
+  <div class="kicker">The 24/7 agents</div>
+  <h2>No 24/7 agent for shoppers names an African launch market. In Nairobi, the merchant's agent is free to start; the shopper's is paid or out of reach.</h2>
+  <p>These agents keep working when their owner is away, placing calls, booking, buying and paying. Five launched for people in 2026; none names an African launch market. Tasks in Gemini is free in six countries; in Kenya it needs a Google AI Pro or Ultra plan, it is not offered in Nigeria, and its calls and payments work only in the United States. Muse is live in seven countries and the Claude Duet preview in five, none of them in Africa. OpenAI's dots and SpaceXSI's Grok Bot come with paid plans.</p>
+  <table class="text">
+    <colgroup><col style="width:14%"><col style="width:15%"><col style="width:33%"><col style="width:38%"></colgroup>
+    <tr><th>Agent and maker</th><th>Launched</th><th>What it does</th><th>Where people can use it</th></tr>
+    <tr><td><b>Tasks in Gemini</b><br>Google</td><td>Testers, May 2026; free, 17 November</td><td>Calls businesses, books appointments and completes purchases with Google Pay</td><td>Free in the US, Canada, Japan, South Korea, Australia and India; with a Google AI Pro or Ultra plan in most other countries, including Kenya, but not Nigeria, the EEA, Switzerland or the UK; calls and payments in the US only</td></tr>
+    <tr><td><b>Grok Bot</b><br>SpaceXSI, formerly xAI</td><td>Beta, 11 August 2026; 1.0, 11 November</td><td>A team of always-on Bots that share a cloud computer of their own, sign in to apps and run work</td><td>Paid Premium, Super and Ultra plans, and plans for teams</td></tr>
+    <tr><td><b>Muse</b><br>Meta</td><td>8 September 2026</td><td>Errands, shopping, bookings and email, in its own app or in WhatsApp</td><td>US, Canada, Japan, Singapore, Mexico, Australia and the UK</td></tr>
+    <tr><td><b>dots</b><br>OpenAI</td><td>29 September 2026</td><td>Agents with their own cloud computer and browser, working across more than 4,000 apps</td><td>ChatGPT Pro, Business and Enterprise plans, with a limited test on Plus; Pro not offered in the EEA, Switzerland or the UK</td></tr>
+    <tr><td><b>Claude Duet</b><br>Anthropic</td><td>Research preview, 21 October 2026</td><td>Watches connected apps and works in the background; asks before it sends, spends, signs or deletes</td><td>Waitlist for Pro, Max and Ultra subscribers in the US, Brazil, India, Indonesia and Japan</td></tr>
+    <tr><td><b>Meta Business Agent</b><br>Meta</td><td>Worldwide, 3 June 2026</td><td>Answers customers, recommends products and closes sales for the business inside WhatsApp, Messenger and Instagram</td><td>Businesses worldwide, free to start; billed per token on the WhatsApp Business Platform from 1 August</td></tr>
+  </table>
+  <p>The last row is the other side of the fork: a Nairobi shop can put Meta's Business Agent, free to start, on its WhatsApp number, while a Nairobi shopper cannot use Muse or Claude Duet and gets Tasks in Gemini only on Google AI Pro or Ultra, without calls or payments. This study runs none of these agents; it measures what they would meet on the web.</p>
+  <p class="small">Sources, checked 29 November 2026: launch posts and help pages from Google (Tasks in Gemini), Meta (Muse, including its UK launch, and Business Agent), SpaceXSI (Grok Bot and The X Subscription), OpenAI (dots) and Anthropic (Claude Duet and its 25 November expansion).</p>
 </section>
 
 <!-- LADDER -->
@@ -329,7 +348,7 @@
     <li><b>Validation input.</b> Home page HTML given to the coders was cut at 600,000 characters for 34 sites.</li>
     <li><b>Policy sweep.</b> A first pass failed on name lookups at high concurrency and was rerun at lower concurrency. The retry of {{retried}} refused, unreachable or server error origins ran the same day rather than at least 24 hours later. It recovered {{rec_ok}} files and {{rec_abs}} confirmed absences; {{excl_pol}} of {{robots}} swept origins ({{excl_pol_p}}) still failed and were left out of policy measures, as registered.</li>
     <li><b>Classifier runs.</b> The first labelling pass was rerun after a field path error left structured data types empty. The registered retry for invalid journey labels was run and a stalled batch resubmitted; a prompt field was renamed with no change in meaning.</li>
-    <li><b>Ownership check.</b> An exploratory second read of ownership (page 10) was added after an independent review.</li>
+    <li><b>Ownership check.</b> An exploratory second read of ownership (page 11) was added after an independent review.</li>
     <li><b>Budget control.</b> Queries were gated by dry run estimates, not a maximum bytes billed setting. Total spend was $53.92, plus about $0.22 for the ownership check, within the $100 cap.</li>
     <li><b>Not in this release.</b> The desktop view, the Agent View Gap, the logistic model, change measures, Cart Functionality precision, redirect flags, per label error correction, the remaining sensitivity analyses, the Similarweb check and the flagship sites viewed by hand will follow.</li>
   </ul>
@@ -338,7 +357,7 @@
     <li>Signals come from home pages only. Product, payment and chat signals often sit deeper; card badges show on home pages more readily than mobile money.</li>
     <li>Bot defences show capability, not blocking: HTTP Archive's crawler fetched every analysed page.</li>
     <li>The coders are language models, not people; Claude Opus 5.5 shares a developer with the classifier. Both saw the detection lists and technologies the classifier used, so agreement on detected inputs is partly mechanical.</li>
-    <li>The classifier could not tell local from foreign for {{unk_focus}} of laddered sites in the five markets ({{unk_us}} in the United States); a second read of ownership (page 10) shows the wall and chat contrasts hold. The journey pass left {{unlab_range}} sites per country unlabelled.</li>
+    <li>The classifier could not tell local from foreign for {{unk_focus}} of laddered sites in the five markets ({{unk_us}} in the United States); a second read of ownership (page 11) shows the wall and chat contrasts hold. The journey pass left {{unlab_range}} sites per country unlabelled.</li>
     <li>The top 5,000 sites by Chrome visits describe what people visit on the web, not commerce that lives in apps. The study measures the doorway, not the room behind it.</li>
   </ul>
   <h3>Conflicts and funding</h3>

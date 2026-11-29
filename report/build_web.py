@@ -5,19 +5,19 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import build as B
 T = B.T
-SITE = "/home/claude/publish/ghsite/repo"
+SITE = "/home/claude/publish/gh2/tbrunoh__tbrunoh.github.io"
 OUT = f"{SITE}/agentic-fork"
 os.makedirs(OUT, exist_ok=True)
 URL = "https://tbrunoh.github.io/agentic-fork/"
 PDF = "24-7-Agents-African-Web.pdf"
 import subprocess
 PAGES = next(l.split()[-1] for l in subprocess.run(["pdfinfo", os.path.join(HERE, PDF)], capture_output=True, text=True).stdout.splitlines() if l.startswith("Pages:"))
-TITLE = "24/7 Agents and the African Web: Africa's web is open to AI agents; the gap is in the chat and the wallet"
+TITLE = "24/7 Agents and the African Web: In five African markets, one commercial website in 14 ends the sale in a chat app"
 SHORT = "24/7 Agents and the African Web"
-DESC = (f"Where 24/7 AI agents such as Tasks in Gemini, Muse, dots, Claude Duet and Grok Bot stand on the African web. Across the top 5,000 websites of Nigeria, Kenya, South Africa, Ghana and Egypt, they meet about a third as many walls as in the "
-        f"United States and a similar share of sites they can act on. One in 14 commercial sites sends buyers to WhatsApp or Telegram with no web checkout.")
+DESC = ("On the top 5,000 websites of Nigeria, Kenya, South Africa, Ghana and Egypt, one commercial site in 14 sends buyers to WhatsApp or Telegram with no web checkout; in the United States, 2 of 1,885 do. "
+        "Fewer sites there refuse AI agents than in the United States; the sale, with its chat and payment, is where 24/7 agents would stop.")
 PUB = "2026-11-29T10:30:00-08:00"
-MOD = "2026-11-29T13:15:00-08:00"
+MOD = "2026-11-29T16:30:00-08:00"
 
 
 def fig(title, svg, note="", legend=""):
@@ -27,14 +27,14 @@ def fig(title, svg, note="", legend=""):
 
 cards = f"""
 <div class="rb-cards" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
- <div class="rb-card"><b>1 in 14</b><span>commercial sites in the five African markets send buyers to WhatsApp or Telegram with no web checkout. In the United States: {T['us_leak_n']} of {T['us_comm']}.</span></div>
  <div class="rb-card"><b>3 times</b><span>as many US sites are walled to AI agents, by robots.txt rules or enterprise bot defences: {T['t0_us']}, against {T['t0_focus']} in the five markets.</span></div>
  <div class="rb-card gold"><b>Half</b><span>of the AI training walls in Nigeria and Kenya sit inside Cloudflare's managed block. In the United States: {T['pm_us']}.</span></div>
  <div class="rb-card gold"><b>{T['pay_ke']}</b><span>of sites with a payment rail other than chat in Kenya accept cards, the only method documented by the agent wallets in this study; {T['pay_gh']} in Ghana, {T['pay_us']} in the United States.</span></div>
 </div>"""
 
 body = f"""
-<p>AI agents that work around the clock now book, buy and pay for people: Google's Tasks in Gemini, Meta's Muse, OpenAI's dots, Anthropic's Claude Duet and SpaceXSI's Grok Bot all launched in 2026. They act on web pages: they read structured data, follow a checkout and pay with a card token. Much of African commerce works differently. A shop shows its goods on a page, then asks the buyer to continue on WhatsApp, and payment often runs on mobile money. This study measured where five African markets stand at that fork, against India, Brazil and the United States, on {T['n_an']} home pages in 21 countries, with hypotheses registered before the data were read.</p>
+<p>The AI agents that shop for people are built for web checkout and card payment: Google's Tasks in Gemini, Meta's Muse, OpenAI's dots, Anthropic's Claude Duet and SpaceXSI's Grok Bot all launched in 2026. Across the 5,000 most visited websites of Nigeria, Kenya, South Africa, Ghana and Egypt, 777 of 11,042 commercial sites send buyers to WhatsApp or Telegram with no web checkout. Fewer sites than in the United States refuse AI agents or run bot defences; the sale is where agents would stop. In Kenya, 13% of local commercial sites take the order in a chat, and nearly a quarter of sites serving a Critical User Journey with a payment rail other than chat do not accept cards, the only method the agent wallets in this study document.</p>
+<p>The bigger question is which way African commerce leans as agents arrive: toward an open web that agents can act on, or toward the chat apps and mobile money where many sales already happen. This study measured where five African markets stand at that fork, against India, Brazil and the United States, on {T['n_an']} home pages in 21 countries, with hypotheses registered before the data were read.</p>
 <p><a class="rb-btn" href="/agentic-fork/{PDF}">Read the full report (PDF, {PAGES} pages)</a> <a class="rb-btn ghost" href="https://github.com/tbrunoh/agentic-fork">Data and code on GitHub</a> <a class="rb-btn ghost" href="https://osf.io/p6xet">Preregistration</a></p>
 {cards}
 <h2>No 24/7 agent for shoppers names an African launch market. In Nairobi, the merchant's agent is free to start; the shopper's is paid or out of reach.</h2>
@@ -53,7 +53,7 @@ body = f"""
 <h2>Most of the web, everywhere, is a brochure an agent can read but not use</h2>
 <p>Every site sits on one rung of a four step ladder. Tier 0 is walled: robots.txt refuses an AI agent, or enterprise bot defences are present. Tier 3 is Agent-Actionable: commerce or service structured data and a way to transact. Tier 2 is the WhatsApp Cliff: a commercial site with no web checkout and a chat exit. Tier 1 is everything else. Tier 3 is thin everywhere: {T['t3_focus']} in the five markets and {T['t3_us']} in the United States.</p>
 {fig("Share of sites on each rung, by country", T['ch_ladder'], "Laddered origins in each country's top 5,000 in the Chrome UX Report, November 2026 HTTP Archive crawl. News, betting and adult sites are left off the ladder.", T['leg_ladder'])}
-<h2>Agents meet a third as many walls in Africa, and foreign sites are far more likely to wall them out</h2>
+<h2>A third as many sites wall out AI agents in Africa, and foreign sites wall them out far more often than local ones</h2>
 <p>{T['t0_us']} of US sites are walled, against {T['t0_focus']} in the five markets. Among sites the classifier could place as local or foreign, {T['t0_foreign']} of foreign sites are walled, close to the US level, against {T['t0_local']} of local ones. Walls that name an AI agent, rather than refusing every crawler, are {T['awn_focus']} of sites in the five markets and {T['awn_us']} in the United States. An exploratory second read of ownership, which counts unknown sites with public signs of a local base as local, gives the same contrast: local sites are walled {T['wl_after']} of the time. A Nairobi pharmacy has not closed its door to agents. It has not yet built one they can use.</p>
 {fig("Share of laddered sites that are walled", T['ch_walls'], "Tier 0: robots.txt refuses at least one agent or AI search user agent of OpenAI, Anthropic, Meta or Google, or Akamai Bot Manager, DataDome, PerimeterX or Kasada is detected, a capability signal.", T['leg_groups'])}
 <h2>One in 14 African commercial sites sends buyers to a chat with no web checkout</h2>
@@ -72,13 +72,13 @@ body = f"""
 <p>Each Critical User Journey in each country is placed by its reach, the share of sites serving it that are Agent-Actionable, and by the share with a chat exit. The Fork Index adds up each country's task mix by quadrant. The US mix falls {T['fi_us_ex']} in Agentic Exclusion and {T['fi_us_open']} in the Open Agent Economy, with almost no chat. Egypt ({T['fi_eg_con']}) and Brazil ({T['fi_br_con']}) are mostly Contested, with both readiness and chat exits at or above the median. Nigeria leans furthest toward the Social Leapfrog. Quadrants are relative to the medians across all cells.</p>
 {fig("The Fork Index: each country's task mix by quadrant", T['ch_fork'], "Weights are each Critical User Journey's share of all site and journey pairs in the country, a proxy for what the most visited sites serve. Thin cells have fewer than 10 sites.", T['leg_fork'])}
 <h2>What should change</h2>
-<p>The open web is not the bottleneck. The chat and the wallet are. Agent makers should treat the chat handoff as a first class step. Payment providers and mobile money operators should give agents a delegated, revocable credential, which would reach the {T['noncard_range']} of paying sites in Kenya, Ghana, Uganda, Côte d'Ivoire and Senegal that do not take cards. Messaging platforms should let agents take part in business chat with the person's consent. Infrastructure platforms should make the defaults that now write AI policy plain, and separate training crawlers from agents acting for a person. African businesses can climb to Agent-Actionable at low cost by adding product and offer structured data and one web payment path beside the chat.</p>
+<p>Few sites in these markets refuse AI agents. The chat and the wallet are where agents would stop. Agent makers should treat the chat handoff as a first class step. Payment providers and mobile money operators should give agents a delegated, revocable credential, which would reach the {T['noncard_range']} of paying sites in Kenya, Ghana, Uganda, Côte d'Ivoire and Senegal that do not take cards. Messaging platforms should let agents take part in business chat with the person's consent. Infrastructure platforms should make plain the defaults behind many sites' AI training walls, and separate training crawlers from agents acting for a person. African businesses can climb to Agent-Actionable at low cost by adding product and offer structured data and one web payment path beside the chat.</p>
 <h2>The scorecard</h2>
 <p>Five of eight registered tests hold: the WhatsApp Cliff (H3), platform managed walls (H4) and the Wallet Gap (H6a, H6b and H6c). Three expected an African lag that did not appear (H1, H2 and H5). Every verdict is unchanged in the three registered sensitivity analyses. Two independent models, Claude Opus 5.5 and DeepSeek V4.1 Flash, coded a stratified sample of 300 sites (299 by both); the classifier agrees with their joint reference on the tier of {T['v_tier']} of sites. The report lists every departure from the registration, including the second coder, which replaced GPT-6.2 Astra.</p>
 <h2>About this study</h2>
 <p>This is personal research by Tom Bruno using public data and public models only: the Chrome UX Report and HTTP Archive in BigQuery, and a robots.txt and llms.txt sweep of {T['robots']} origins. No Google internal data was used and no agent was run. Hypotheses, tier rules, detection lists and prompts were registered on the Open Science Framework before the analysis.</p>
 <p id="crawler"><b>The crawler.</b> If your logs show the user agent <code>AgentsAfricaStudy/1.0 (+https://osf.io/p6xet)</code>, it came from this study. It requested /robots.txt and /llms.txt once per origin from the United States in late November 2026, with one retry for refused, unreachable or server error responses, and it is not running now. Questions about the crawler: <a class="contact-btn" href="mailto:maintainers@korext.com">Contact</a></p>
-<p class="rb-cite">Cite as: Tom Bruno (2026). 24/7 Agents and the African Web: The Agentic Exclusion Gap or the Social Leapfrog. https://tbrunoh.github.io/agentic-fork/. Data and code: <a href="https://doi.org/10.5281/zenodo.24659288">doi:10.5281/zenodo.24659288</a>. Preregistration: <a href="https://osf.io/p6xet">osf.io/p6xet</a>.</p>
+<p class="rb-cite">Cite as: Tom Bruno (2026). 24/7 Agents and the African Web: In five African markets, one commercial website in 14 ends the sale in a chat app. https://tbrunoh.github.io/agentic-fork/. Data and code: <a href="https://doi.org/10.5281/zenodo.24659288">doi:10.5281/zenodo.24659288</a>. Preregistration: <a href="https://osf.io/p6xet">osf.io/p6xet</a>.</p>
 """
 
 wc = len(re.sub(r"<[^>]+>", " ", re.sub(r"<svg.*?</svg>", " ", body, flags=re.S)).split())
@@ -130,7 +130,7 @@ page = f"""<!DOCTYPE html>
 <link rel="alternate" type="text/markdown" href="/llms-full.txt" title="Full text for AI agents">
 <link rel="alternate" type="application/pdf" href="/agentic-fork/{PDF}" title="{SHORT} (PDF)">
 <meta name="theme-color" content="#FFFFFF">
-<meta name="citation_title" content="24/7 Agents and the African Web: The Agentic Exclusion Gap or the Social Leapfrog">
+<meta name="citation_title" content="24/7 Agents and the African Web: In five African markets, one commercial website in 14 ends the sale in a chat app">
 <meta name="citation_author" content="Bruno, Tom">
 <meta name="citation_publication_date" content="2026/11/29">
 <meta name="citation_pdf_url" content="{URL}{PDF}">
@@ -162,8 +162,8 @@ page = f"""<!DOCTYPE html>
   <article>
     <header>
       <div class="eyebrow">Research</div>
-      <h1>Africa's web is open to AI agents. The gap is in the chat and the wallet.</h1>
-      <p class="dek">24/7 Agents and the African Web: the Agentic Exclusion Gap or the Social Leapfrog. A preregistered study of the top 5,000 websites in 21 countries.</p>
+      <h1>In five African markets, one commercial website in 14 ends the sale in a chat app. In the United States, 2 of 1,885 do.</h1>
+      <p class="dek">24/7 Agents and the African Web: a preregistered study of the top 5,000 websites in 21 countries, and where AI agents that shop for people would stop.</p>
       <p class="meta">By <a href="/">Tom Bruno</a> · <time datetime="2026-11-29">29 November 2026</time> · Original research</p>
     </header>
     <div class="body">
@@ -180,7 +180,7 @@ page = f"""<!DOCTYPE html>
 <li><a href="https://llmstxt.org/">The llms.txt proposal</a></li>
       </ol>
     </section>
-    <p class="next">Read next: <a href="/reading-bill/">The Reading Bill: what it costs an AI agent to read the African web</a></p>
+    <p class="next">Read next: <a href="/reading-bill/">The Reading Bill: On the median African web page, 98% of the HTML an AI agent reads is markup</a></p>
   </article>
 </main>
 {footer}"""
@@ -193,16 +193,16 @@ og = f"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Newsreader;font-weight:500;src:url(node_modules/@fontsource/newsreader/files/newsreader-latin-500-normal.woff2)}}
 body{{margin:0;width:1200px;height:630px;position:relative;overflow:hidden;background:#006B69;font-family:Inter}}
 .k{{position:absolute;left:72px;top:60px;font-size:20px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#E8C69F}}
-h1{{position:absolute;left:72px;top:96px;margin:0;width:760px;font-family:Newsreader;font-weight:500;font-size:62px;line-height:1.06;color:#fff}}
+h1{{position:absolute;left:72px;top:96px;margin:0;width:760px;font-family:Newsreader;font-weight:500;font-size:54px;line-height:1.08;color:#fff}}
 .n{{position:absolute;right:72px;top:96px;text-align:right;width:280px}}
-.n b{{display:block;font-family:Newsreader;font-weight:500;font-size:96px;color:#fff;line-height:1}}
+.n b{{display:block;white-space:nowrap;font-family:Newsreader;font-weight:500;font-size:64px;color:#fff;line-height:1}}
 .n span{{font-size:21px;color:#F4F1EC;line-height:1.35}}
-.by{{position:absolute;left:74px;top:372px;font-size:21px;color:#F4F1EC}}
+.by{{position:absolute;left:74px;top:388px;font-size:21px;color:#F4F1EC}}
 svg{{position:absolute;left:0;bottom:0}}
 </style></head><body>
 <div class="k">Original research · 24/7 Agents and the African Web</div>
-<h1>Africa's web is open to AI agents. The gap is in the chat and the wallet.</h1>
-<div class="n"><b>1 in 14</b><span>commercial sites in five African markets send buyers to a chat with no web checkout</span></div>
+<h1>In five African markets, one commercial website in 14 ends the sale in a chat app</h1>
+<div class="n"><b>2 of 1,885</b><span>commercial websites in the United States do the same</span></div>
 <div class="by">Tom Bruno · tbrunoh.github.io/agentic-fork</div>
 <svg viewBox="0 0 1000 300" width="1200" height="190" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M0,120 C150,72 300,160 470,115 C640,70 790,148 1000,100 L1000,300 L0,300 Z" fill="#E8C69F"/>

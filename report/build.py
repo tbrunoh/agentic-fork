@@ -252,8 +252,8 @@ T = dict(
     unk_after=rng(unk_after, 0), wl_after=rng(wl), lk_after=rng(lk), wf_after=rng(wf), lkf_after=rng(lkf), cc_share=rng(ccs, 0), f_cc_max=P(fcc, 0),
     gh_gap2=P(gh_gap, 0).rstrip("%"), gh_reg=P(gh_reg, 0).rstrip("%"), gh_n=f"{OWN['gh']['h'][0][1]}",
     us_ev_l=P(OWN["us"]["L"][1] / OWN["us"]["L"][0], 0), us_ev_f=P(OWN["us"]["F"][1] / OWN["us"]["F"][0], 0),
-    title_full="24/7 Agents and the African Web: The Agentic Exclusion Gap or the Social Leapfrog",
-    meta_desc="Africa's top websites are more open to AI agents than America's, and as ready for them. The gap is in the chat and the wallet: far more African commercial sites hand buyers to WhatsApp or take payment without cards.",
+    title_full="24/7 Agents and the African Web: In five African markets, one commercial website in 14 ends the sale in a chat app",
+    meta_desc="On the top 5,000 websites of Nigeria, Kenya, South Africa, Ghana and Egypt, one commercial site in 14 sends buyers to WhatsApp or Telegram with no web checkout; in the United States, 2 of 1,885 do. Fewer sites refuse AI agents than in the United States; the sale, with its chat and payment, is where agents would stop.",
 )
 
 

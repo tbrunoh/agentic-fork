@@ -10,11 +10,11 @@
   </svg>
   <div class="inner">
     <div class="kick">Original research  ·  24/7 Agents and the African Web</div>
-    <h1>Africa's web is open to AI agents. The gap is in the chat and the wallet.</h1>
-    <p class="lede">Across the 5,000 most visited websites of Nigeria, Kenya, South Africa, Ghana and Egypt, AI agents meet about a third as many walls as in the United States, and find a similar share of sites they can act on. The divide opens at the moment of sale: African commercial sites far more often hand the buyer to a WhatsApp chat, or take payment without cards, where agents built for web checkout do not yet reach.</p>
+    <h1>In five African markets, one commercial website in 14 ends the sale in a chat app. In the United States, 2 of 1,885 do.</h1>
+    <p class="lede">The AI agents that shop for people are built for web checkout and card payment. Across the five markets, 777 of 11,042 commercial sites send buyers to WhatsApp or Telegram with no web checkout. Fewer sites than in the United States refuse AI agents or run bot defences; the sale is where agents would stop. In Kenya, 13% of local commercial sites take the order in a chat, and nearly a quarter of sites serving a Critical User Journey with a payment rail other than chat do not accept cards, the only method the agent wallets in this study document.</p>
   </div>
   <div class="stats">
-    <div class="stat"><b>1 in 14</b><span>commercial sites in the five African markets send buyers to WhatsApp or Telegram with no web checkout. In the United States: {{us_leak_n}} of {{us_comm}}.</span></div>
+    <div class="stat"><b>{{pay_ke}}</b><span>of Kenyan sites serving a Critical User Journey with a payment rail other than chat accept cards, the only method agent wallets here document. In the United States: {{pay_us}}.</span></div>
     <div class="stat"><b>3 times</b><span>as many US sites are walled to AI agents, by robots.txt rules or enterprise bot defences: {{t0_us}}, against {{t0_focus}} in the five markets.</span></div>
     <div class="stat"><b>Half</b><span>of the AI training walls in Nigeria and Kenya sit inside Cloudflare's managed block. In the United States: {{pm_us}}.</span></div>
   </div>
@@ -28,18 +28,18 @@
 <section>
   <div class="kicker">Summary</div>
   <h2>Seven findings for anyone building agents, payments or policy for Africa</h2>
-  <p class="lead">Measured on {{n_an}} home pages in 21 countries, the gap that 24/7 AI agents such as Tasks in Gemini, Meta's Muse, OpenAI's dots, Claude Duet and Grok Bot face in Africa is not where most people look.</p>
+  <p class="lead">Measured on {{n_an}} home pages in 21 countries, what would stop 24/7 AI agents in Africa is not refusal at the door, which is rarer than in the United States, but the chat and the payment at the end of a sale.</p>
   <div class="findings">
     <div class="finding"><div class="n">1</div><div>
-      <h4>African websites are more open to agents than American ones.</h4>
+      <h4>Fewer African sites refuse AI agents or run bot defences than American ones.</h4>
       <p>{{t0_us}} of US sites are walled to AI agents, by robots.txt rules or enterprise bot defences, against {{t0_focus}} in the five African markets. Foreign sites are walled far more often than local ones.</p>
-      <p class="so"><b>For agent makers:</b> the African open web is not closed to you. It is waiting.</p></div></div>
+      <p class="so"><b>For agent makers:</b> most of these sites have not said no to agents; few have built a way for them to act.</p></div></div>
     <div class="finding"><div class="n">2</div><div>
       <h4>Few sites anywhere are ready for an agent to act, and Africa is not behind.</h4>
       <p>Sites an agent can act on are {{t3_focus}} of the ladder in the five markets and {{t3_us}} in the United States. Among local sites serving agent tasks, Egypt reaches {{r3_eg}}, the United States {{r3_us}}.</p>
       <p class="so"><b>For everyone:</b> agent readiness is a global problem, not an African deficit.</p></div></div>
     <div class="finding"><div class="n">3</div><div>
-      <h4>The WhatsApp Cliff is real, and it is steep.</h4>
+      <h4>One commercial site in 14 sends buyers to a chat with no web checkout.</h4>
       <p>{{leak_focus}} of commercial sites in the five markets send buyers to WhatsApp or Telegram with no web checkout, against {{leak_us}} in the United States. India ({{leak_in}}) and Brazil ({{leak_br}}) show the same pattern.</p>
       <p class="so"><b>For agent makers:</b> on one in 14 commercial sites the last step is a chat, so an agent that cannot use chat cannot finish those sales.</p></div></div>
     <div class="finding"><div class="n">4</div><div>
@@ -47,24 +47,24 @@
       <p>Among sites serving a Critical User Journey with a payment rail other than chat, {{pay_ke}} in Kenya and {{pay_gh}} in Ghana accept cards, the only method documented by the agent wallets in this study, against {{pay_us}} in the United States.</p>
       <p class="so"><b>For payment providers:</b> mobile money needs an agent credential, or agents cannot pay those merchants.</p></div></div>
     <div class="finding"><div class="n">5</div><div>
-      <h4>A platform setting writes much of Africa's AI policy.</h4>
+      <h4>In the five markets, up to half of AI training walls come from one Cloudflare setting.</h4>
       <p>{{pm_focus}} of AI training walls in the five markets sit inside Cloudflare's managed block, against {{pm_us}} in the United States.</p>
       <p class="so"><b>For platforms:</b> defaults now carry policy weight in Africa, so they deserve plain choices.</p></div></div>
     <div class="finding"><div class="n">6</div><div>
-      <h4>Local sites hold their ground on the tasks agents target.</h4>
+      <h4>Sites for the tasks agents target are not measurably more foreign than others.</h4>
       <p>Sites for restaurant reservations, tickets, travel and groceries are not measurably more foreign than news, finance, telecoms or government sites. Ghana's {{h1_gh}} point gap does not survive the registered test.</p>
       <p class="so"><b>For policymakers:</b> the open web is not where these markets lose ground; the data point to chat and wallets instead.</p></div></div>
     <div class="finding"><div class="n">7</div><div>
-      <h4>Thirteen more African countries tell the same story.</h4>
+      <h4>Thirteen more African countries show the same pattern.</h4>
       <p>Walls stay at {{t0_cont}} of laddered sites and the WhatsApp Cliff at {{leak_cont}} of commercial sites. Card acceptance falls to {{pay_sn}} in Senegal and {{pay_ci}} in Côte d'Ivoire.</p>
-      <p class="so"><b>For investors:</b> the pattern is continental, so the fix can be too.</p></div></div>
+      <p class="so"><b>For investors:</b> the chat exit appears in all 18 African countries measured, so tools built for it can travel.</p></div></div>
   </div>
 </section>
 
 <!-- WHY -->
 <section>
   <div class="kicker">Why this matters</div>
-  <h2>Agents are learning to shop. They learned on a web that looks like America's.</h2>
+  <h2>Agents now shop for people, and they are built for web checkout and cards</h2>
   <p>A new class of AI agent works for people around the clock: it watches prices, books tables, renews subscriptions and pays bills. Google, Meta, OpenAI, Anthropic and SpaceXSI all launched one in 2026; the next page names them. These agents act on web pages. They read structured data, follow a checkout and pay with a card token. That is how much of the US web is built.</p>
   <p>Much of African commerce is built differently. A shop shows its goods on a page, then asks the buyer to continue on WhatsApp. Payment often runs on mobile money, sometimes arranged in the chat itself. This raises a sharp question for the next decade of the internet: will agents pass Africa by, or will Africa skip the open web, as it skipped landlines, and meet agents inside the apps where commerce already lives?</p>
   <div class="callout"><b>The fork in one sentence.</b> The <b>Agentic Exclusion Gap</b> says the open web agents can act on barely covers African daily life, so agents will serve foreign sites. The <b>Social Leapfrog</b> says African commerce has moved to chat and mobile money, so agents must meet it there. This study measures which way five African markets lean, against India, Brazil and the United States.</div>
@@ -121,7 +121,7 @@
 <!-- WALLS -->
 <section>
   <div class="kicker">Finding 1  ·  Walls</div>
-  <h2>Agents meet a third as many walls in Africa, and foreign sites are far more likely to wall them out than local ones</h2>
+  <h2>A third as many sites wall out AI agents in Africa, and foreign sites wall them out far more often than local ones</h2>
   <p>{{t0_us}} of US laddered sites are walled, against {{t0_focus}} in the five markets. Across all analysed sites, robots.txt walls reach {{aw_us}} in the United States against {{aw_focus}}, and enterprise bot defences {{bot_us}} against {{bot_focus}}. Walls that name an AI agent, rather than refusing every crawler, are {{awn_focus}} of sites in the five markets and {{awn_us}} in the United States.</p>
   <div class="fig">
     <div class="ft">Share of laddered sites that are walled</div>
@@ -279,7 +279,7 @@
 <!-- WHAT SHOULD CHANGE -->
 <section>
   <div class="kicker">What should change</div>
-  <h2>The open web is not the bottleneck. The chat and the wallet are.</h2>
+  <h2>Few sites here refuse AI agents. The chat and the wallet are where agents would stop.</h2>
   <p class="lead">If agents are to serve Africa, they must finish the job where African commerce finishes it. That shifts the work from site owners to the companies that build agents, wallets and platforms.</p>
   <div class="two tight">
     <div>
@@ -294,12 +294,12 @@
       <h3>Infrastructure platforms</h3>
       <p>Defaults now carry policy weight. When half of a country's AI training walls sit in one managed block, the choices behind it should be plain, and training crawlers should be separated clearly from agents acting for a person.</p>
       <h3>African businesses and site builders</h3>
-      <p>African sites are open, and many already link to chat. Adding product and offer structured data, and one web payment path beside the chat, would lift a site to Agent-Actionable at low cost.</p>
+      <p>Few African sites refuse agents, and many already link to chat. Adding product and offer structured data, and one web payment path beside the chat, would lift a site to Agent-Actionable at low cost.</p>
       <h3>Policymakers and researchers</h3>
       <p>Digital sovereignty debates focus on the open web. These results point to chat platforms and wallets as the new gatekeepers of African commerce. Measuring commerce that lives off the web is the next research task.</p>
     </div>
   </div>
-  <div class="callout"><b>The Social Leapfrog is a choice, not a forecast.</b> African sites are already open to agents. Whether agents serve African buyers now depends on decisions by three kinds of company more than on millions of site owners: who lets agents into business chat, who gives agents a mobile money credential, and who sets the defaults that write AI policy.</div>
+  <div class="callout"><b>The Social Leapfrog is a choice, not a forecast.</b> Few African sites refuse agents today. Whether agents serve African buyers now depends on decisions by three kinds of company more than on millions of site owners: who lets agents into business chat, who gives agents a mobile money credential, and who sets the defaults behind many sites' AI training walls.</div>
 </section>
 
 <!-- SCORECARD -->
@@ -384,7 +384,7 @@
       <p>The sweep identified itself as AgentsAfricaStudy/1.0 with a link to the registration, and made one request per file per origin.</p>
     </div>
   </div>
-  <div class="cite">Cite as: Tom Bruno (2026). 24/7 Agents and the African Web: The Agentic Exclusion Gap or the Social Leapfrog. tbrunoh.github.io/{{slug}}. Preregistration: osf.io/p6xet. © Tom Bruno 2026. Text and figures under CC BY 4.0; code under Apache 2.0.</div>
+  <div class="cite">Cite as: Tom Bruno (2026). 24/7 Agents and the African Web: In five African markets, one commercial website in 14 ends the sale in a chat app. tbrunoh.github.io/{{slug}}. Preregistration: osf.io/p6xet. © Tom Bruno 2026. Text and figures under CC BY 4.0; code under Apache 2.0.</div>
 </section>
 
 </body>

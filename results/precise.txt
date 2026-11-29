@@ -1,0 +1,145 @@
+countries / ao / flyer_tax : 0.432486
+countries / ao / sovereignty_share : 0.370456
+countries / ao / tier_share / 3 : 0.01649
+countries / br / llms_txt : 0.098456
+countries / br / rails / banktransfer : 0.011489
+countries / br / tier_share / 3 : 0.033509
+countries / bw / rails / paymentinchat : 0.065549
+countries / ci / llms_txt : 0.091463
+countries / ci / no_policy_reading : 0.123542
+countries / gh / agent_wall : 0.05849
+countries / gh / tier_share / 2 : 0.051505
+countries / in / agent_wall : 0.065027
+countries / in / chat_exit : 0.13352
+countries / in / flyer_tax : 0.450512
+countries / in / platform_managed_wall_share : 0.408451
+countries / in / tier_share / 1 : 0.851541
+countries / ke / rails / card : 0.068456
+countries / ke / tier_share / 3 : 0.02047
+countries / ma / agent_wall : 0.072459
+countries / ma / chat_only_rail_share : 0.334532
+countries / ma / local_commerce_share : 0.1365
+countries / mz / blocking_bot_mgmt : 0.030495
+countries / mz / chat_exit : 0.087458
+countries / mz / rails / banktransfer : 0.001489
+countries / mz / social_exit : 0.3115
+countries / na / local_commerce_share : 0.098543
+countries / ng / agent_payable_share : 0.931507
+countries / ng / social_exit : 0.254473
+countries / ng / tier_share / 2 : 0.055003
+countries / rw / betting_share : 0.026544
+countries / rw / no_policy_reading : 0.061498
+countries / rw / rails / mobilemoney : 0.011459
+countries / rw / social_exit : 0.344456
+countries / rw / tier_share / 2 : 0.047523
+countries / sn / local_commerce_share : 0.072503
+countries / sn / rails / mobilemoney : 0.03052
+countries / sn / tier_share / 3 : 0.027506
+countries / tg / agent_payable_share : 0.8125
+countries / tg / agent_wall : 0.074953
+countries / tz / llms_txt : 0.080528
+countries / tz / local_commerce_share : 0.089506
+countries / tz / rails / cash : 0.005519
+countries / ug / agent_payable_share : 0.690476
+countries / ug / sovereignty_share : 0.448502
+countries / us / blocking_bot_mgmt : 0.131536
+countries / us / rails / card : 0.191462
+countries / za / blocking_bot_mgmt : 0.022469
+countries / za / chat_only_rail_share : 0.355014
+countries / za / rails / banktransfer : 0.002467
+countries / za / tier_share / 2 : 0.040521
+countries / zw / social_exit : 0.368538
+fork_index / eg / AgenticExclusion : 0.161423
+fork_index / gh / AgenticExclusion : 0.133477
+fork_index / za / Contested : 0.395459
+fork_map / cells / 10 / 3 : 0.02503
+fork_map / cells / 12 / 3 : 0.015495
+fork_map / cells / 15 / 4 : 0.125
+fork_map / cells / 17 / 4 : 0.045455
+fork_map / cells / 23 / 3 : 0.395459
+fork_map / cells / 23 / 4 : 0.088517
+fork_map / cells / 24 / 3 : 0.360454
+fork_map / cells / 24 / 5 : 0.136483
+fork_map / cells / 30 / 4 : 0.125
+fork_map / cells / 31 / 4 : 0.081481
+fork_map / cells / 33 / 4 : 0.176471
+fork_map / cells / 34 / 3 : 0.133477
+fork_map / cells / 34 / 5 : 0.056452
+fork_map / cells / 37 / 3 : 0.057456
+fork_map / cells / 4 / 3 : 0.100518
+fork_map / cells / 43 / 5 : 0.190476
+fork_map / cells / 45 / 5 : 0.193548
+fork_map / cells / 46 / 5 : 0.1875
+fork_map / cells / 49 / 5 : 0.099526
+fork_map / cells / 51 / 4 : 0.034483
+fork_map / cells / 57 / 3 : 0.274486
+fork_map / cells / 66 / 3 : 0.239476
+fork_map / median_chat : 0.190476
+results / H1 / ci / ng / 1 : 0.178501
+results / H1 / ci / us / 0 : -0.090511
+results / H1 / ci / za / 1 : 0.1485
+results / H2 / ci / br / 0 : 0.904996
+results / H2 / ci / br / 1 : 0.946494
+results / H2 / ci / gh / 0 : 0.892469
+results / H2 / ci / in / 1 : 0.976519
+results / H2 / ci / ke / 0 : 0.898501
+results / H2 / ci / ng / 1 : 0.981484
+results / H2 / ci / us / 0 : 0.96496
+results / H2 / diff / eg : -0.102502
+results / H2 / diff_ci / ng / 1 : 0.007489
+results / H2 / point / in : 0.961538
+results / H2 / point / ng : 0.964481
+results / H3 / ci / br / 1 : 0.118454
+results / H3 / ci / za / 1 : 0.058513
+results / H3 / diff_ci / ng / 0 : 0.062527
+results / H4 / ci / gh / 1 : 0.51145
+results / H4 / point / in : 0.408451
+results / H5 / by / ke / imputed_share : 0.197451
+results / H6a / ci / ke / 1 : 0.847458
+results / H6a / diff / ng : -0.068493
+results / H6a / diff_ci / ke / 1 : -0.152542
+results / H6a / point / ng : 0.931507
+sens / betting_in / H3 / point / in : 0.095009
+sens / betting_in / H4 / point / in : 0.408451
+sens / betting_in / H6a / point / ng : 0.931507
+sens / unknown_foreign / H2 / point / in : 0.961538
+sens / unknown_foreign / H2 / point / ng : 0.964481
+sens / unknown_foreign / H4 / point / in : 0.408451
+sens / unknown_foreign / H6a / point / ng : 0.931507
+sens / walls_unread / H3 / point / eg : 0.084534
+sens / walls_unread / H4 / point / in : 0.408451
+sens / walls_unread / H6a / point / ng : 0.931507
+split / ao / foreign / chat : 0.097514
+split / bw / foreign / tier / 1 : 0.768519
+split / bw / local / tier / 1 : 0.844538
+split / bw / local_share_serving : 0.349515
+split / ci / foreign / tier / 2 : 0.02046
+split / eg / share_serving : 0.255036
+split / gh / foreign / tier / 1 : 0.768496
+split / gh / foreign / tier / 2 : 0.02148
+split / gh / local / tier / 3 : 0.048495
+split / gh / local_share_serving : 0.73499
+split / in / local / chat : 0.19254
+split / in / share_serving : 0.331466
+split / ke / foreign / tier / 0 : 0.175
+split / ke / local / tier / 3 : 0.040541
+split / mz / foreign / chat : 0.081466
+split / mz / local_share_serving : 0.429508
+split / na / local / chat : 0.133479
+split / na / local / tier / 1 : 0.842451
+split / ng / foreign / tier / 0 : 0.186544
+split / rw / foreign / tier / 0 : 0.175542
+split / rw / local / tier / 0 : 0.015038
+split / sn / local / tier / 3 : 0.045455
+split / tz / foreign / tier / 1 : 0.734545
+split / ug / foreign / tier / 1 : 0.770492
+split / ug / local / leak : 0.18552
+split / zw / foreign / tier / 3 : 0.04251
+split / zw / local / tier / 2 : 0.133531
+validation / journeys / airtime,dataandlocaltransport / dis : 0.023458
+validation / journeys / airtime,dataandlocaltransport / p : 0.750505
+validation / journeys / governmentservices / r : 0.706485
+validation / journeys / groceriesandhouseholdrestock / dis : 0.00649
+validation / journeys / orderingfoodandgoodsbychat / dis : 0.03449
+validation / journeys / orderingfoodandgoodsbychat / p : 0.649484
+validation / journeys / orderingfoodandgoodsbychat / r : 0.460487

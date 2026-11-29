@@ -2,7 +2,9 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24659288.svg)](https://doi.org/10.5281/zenodo.24659288)
 
-**The Agentic Exclusion Gap or the Social Leapfrog.** Africa's web is open to AI agents. The gap is in the chat and the wallet.
+**In five African markets, one commercial website in 14 ends the sale in a chat app. In the United States, 2 of 1,885 do.**
+
+The AI agents that shop for people are built for web checkout and card payment. Across the 5,000 most visited websites of Nigeria, Kenya, South Africa, Ghana and Egypt, 777 of 11,042 commercial sites send buyers to WhatsApp or Telegram with no web checkout. Fewer sites than in the United States refuse AI agents or run bot defences; the sale is where agents would stop. In Kenya, 13% of local commercial sites take the order in a chat, and nearly a quarter of sites serving a Critical User Journey with a payment rail other than chat do not accept cards, the only method the agent wallets in this study document.
 
 The 24/7 agents are the AI agents that keep working when their owner is away, booking, buying and paying on a person's behalf: Google's Tasks in Gemini, Meta's Muse, OpenAI's dots, Anthropic's Claude Duet and SpaceXSI's Grok Bot, all launched in 2026. None names an African launch market: all five reach African users only through paid plans or not at all, while Meta offers its Business Agent, free to start, to businesses worldwide on WhatsApp. This study runs none of them; it measures what they would meet on the web.
 
@@ -53,6 +55,6 @@ The author works at Google. This is personal research using public data and publ
 
 ## Cite
 
-Tom Bruno (2026). *24/7 Agents and the African Web: The Agentic Exclusion Gap or the Social Leapfrog.* https://tbrunoh.github.io/agentic-fork/. Data and code: [doi:10.5281/zenodo.24659288](https://doi.org/10.5281/zenodo.24659288). Preregistration: https://osf.io/p6xet
+Tom Bruno (2026). *24/7 Agents and the African Web: In five African markets, one commercial website in 14 ends the sale in a chat app.* https://tbrunoh.github.io/agentic-fork/. Data and code: [doi:10.5281/zenodo.24659288](https://doi.org/10.5281/zenodo.24659288). Preregistration: https://osf.io/p6xet
 
 Text, figures and data are under CC BY 4.0 (see `LICENSE-CONTENT.md`); code is under Apache 2.0 (see `LICENSE`).

@@ -55,6 +55,6 @@ The author works at Google. This is personal research using public data and publ
 
 ## Cite
 
-Tom Bruno (2026). *24/7 Agents and the African Web: In five African markets, one commercial website in 14 ends the sale in a chat app.* https://tbrunoh.github.io/agentic-fork/. Data and code: [doi:10.5281/zenodo.24659288](https://doi.org/10.5281/zenodo.24659288). Preregistration: https://osf.io/p6xet
+Tom Bruno (2026). *In five African markets, one commercial website in 14 ends the sale in a chat app. In the United States, 2 of 1,885 do.* https://tbrunoh.github.io/agentic-fork/. Data and code: [doi:10.5281/zenodo.24659288](https://doi.org/10.5281/zenodo.24659288). Preregistration: https://osf.io/p6xet
 
 Text, figures and data are under CC BY 4.0 (see `LICENSE-CONTENT.md`); code is under Apache 2.0 (see `LICENSE`).

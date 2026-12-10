@@ -9,7 +9,7 @@ authors:
 date-released: "2026-11-29"
 url: "https://tbrunoh.github.io/agentic-fork/"
 abstract: "A preregistered study (osf.io/p6xet) of the top 5,000 websites in Nigeria, Kenya, South Africa, Ghana and Egypt against India, Brazil and the United States, with 13 further African countries as a continental check, on the November 2026 HTTP Archive crawl and a robots.txt and llms.txt sweep. One commercial site in 14 in the five African markets sends buyers to WhatsApp or Telegram with no web checkout (777 of 11,042, or 7.0%; 5.0% to 8.7% by country), against 2 of 1,885 (0.11%) in the United States. Fewer sites in the five markets are walled to AI agents by robots.txt refusals or bot defences (6.2% to 8.6% against 22.3%), and a similar share are ready for an agent to act (1.4% to 3.0% against 2.1%); 77% of sites serving a Critical User Journey with a non chat payment rail accept cards in Kenya, and 75% in Ghana; and 37% to 50% of AI training walls sit inside Cloudflare's managed block, against 13%. This archive holds the report, the registration attachments, site level data, aggregate results and the code."
-version: 1.2.0
+version: 1.2.1
 doi: 10.5281/zenodo.24659288
 repository-code: "https://github.com/tbrunoh/agentic-fork"
 license: CC-BY-4.0

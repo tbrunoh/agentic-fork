@@ -1,6 +1,6 @@
 import pikepdf
-T="24/7 Agents and the African Web: In five African markets, one commercial website in 14 ends the sale in a chat app"
-S="On the top 5,000 websites of Nigeria, Kenya, South Africa, Ghana and Egypt, one commercial site in 14 sends buyers to WhatsApp or Telegram with no web checkout; in the United States, 2 of 1,885 do."
+T="Where shopping agents may encounter chat: a website study across five African markets"
+S="On the top 5,000 websites of Nigeria, Kenya, South Africa, Ghana and Egypt, 777 of 11,042 commercial or service website records showed a WhatsApp or Telegram signal and no web checkout detected by home page rules."
 p=pikepdf.open('24-7-Agents-African-Web.pdf',allow_overwriting_input=True)
 with p.open_metadata() as m:
     m['dc:title']=T; m['dc:creator']=['Tom Bruno']; m['dc:description']=S

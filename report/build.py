@@ -28,6 +28,7 @@ for line in open(f"{HERE}/../results/precise.txt"):
 R, C, SPL, V = D["results"], D["countries"], D["split"], D["validation"]
 SLUG = "agentic-fork"
 DATE = "29 November 2026"
+REV_DATE = "13 December 2026"
 NAME = dict(ng="Nigeria", ke="Kenya", za="South Africa", gh="Ghana", eg="Egypt", **{"in": "India"}, br="Brazil", us="United States",
             ao="Angola", bw="Botswana", ci="Côte d'Ivoire", et="Ethiopia", ma="Morocco", mz="Mozambique", na="Namibia",
             rw="Rwanda", sn="Senegal", tg="Togo", tz="Tanzania", ug="Uganda", zw="Zimbabwe")
@@ -59,8 +60,8 @@ sw = D["sweep"]
 excluded_policy = sw["final"]["refused"] + sw["final"]["unreachable"] + sw["final"]["server_error"]
 
 # ---------- charts ----------
-SEGS = [("0", "Tier 0  Walled", TIER_COL["0"], "#FFFFFF"), ("1", "Tier 1  Brochureware", TIER_COL["1"], BASALT),
-        ("2", "Tier 2  WhatsApp Cliff", TIER_COL["2"], "#FFFFFF"), ("3", "Tier 3  Agent-Actionable", TIER_COL["3"], "#FFFFFF")]
+SEGS = [("0", "Tier 0  Robots.txt refusal or bot defence", TIER_COL["0"], "#FFFFFF"), ("1", "Tier 1  Nothing else detected", TIER_COL["1"], BASALT),
+        ("2", "Tier 2  Chat signal, no checkout detected", TIER_COL["2"], "#FFFFFF"), ("3", "Tier 3  Structured data + transaction signal", TIER_COL["3"], "#FFFFFF")]
 ch_ladder = stacked100([(NAME[c], C[c]["tier_share"]) for c in CONF], SEGS, label_w=92, group_gaps=(5,), min_label=0.012, d=0)
 leg_ladder = legend([(s[1], s[2]) for s in SEGS])
 
@@ -76,8 +77,7 @@ ch_leak_lf = hbars([(NAME[c], SPL[c]["local"]["leak"]) for c in CONF], label_w=9
                    group_gaps=(5,), ticks=[0, 0.05, 0.1, 0.15, 0.2],
                    note=[f"·  foreign sites {P(SPL[c]['foreign']['leak'])}" for c in CONF])
 
-ch_pay = dot_ci([(NAME[c], R["H6a"]["point"][c], *R["H6a"]["ci"][c]) for c in CONF], 0.6, 1.0, label_w=92,
-                ticks=[0.6, 0.7, 0.8, 0.9, 1.0], group_gaps=(5,), colours=[GROUP_COL[c] for c in CONF])
+ch_pay = None  # drawn after the card counts are loaded: raw fractions, no intervals
 ch_chatonly = hbars([(NAME[c], C[c]["chat_only_rail_share"]) for c in CONF], label_w=92, xmax=0.9,
                     colours=[GROUP_COL[c] for c in CONF], group_gaps=(5,), ticks=[0, 0.25, 0.5, 0.75])
 
@@ -85,7 +85,7 @@ ch_pm = dot_ci([(NAME[c], R["H4"]["point"][c], *R["H4"]["ci"][c]) for c in CONF]
                ticks=[0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6], group_gaps=(5,), colours=[GROUP_COL[c] for c in CONF],
                fmt=lambda v: P(v, 0))
 
-ch_ready = dot_ci([(NAME[c], t3_local[c], *t3_local_ci[c]) for c in CONF], 0, 0.17, label_w=92, row_h=15,
+ch_ready = dot_ci([(NAME[c], t3_local[c], *t3_local_ci[c]) for c in CONF], 0, 0.17, label_w=92, row_h=13,
                   ticks=[0, 0.05, 0.1, 0.15], group_gaps=(5,), colours=[GROUP_COL[c] for c in CONF])
 
 QCOL = {"Open Agent Economy": TIDE, "Contested": CANOPY, "Social Leapfrog": GOLD, "Agentic Exclusion": "#4A5A62", "Thin cells": "#D4CCC0"}
@@ -101,8 +101,8 @@ for cc, j, n, w, reach, chat, q in FM["cells"]:
 ch_scatter = scatter(pts, xmax=0.30, ymax=0.72, xcut=FM["median_reach"], ycut=FM["median_chat"],
                      quad_labels=("Social Leapfrog", "Contested", "Agentic Exclusion", "Open Agent Economy"), h=330,
                      xt=[0, 0.01, 0.05, 0.1, 0.2, 0.3], yt=[0, 0.2, 0.4, 0.6], xsqrt=True, bl_low=0.075,
-                     xlab="Critical User Journey Reach: share of sites serving the journey that are Agent-Actionable",
-                     ylab="Share with a chat exit")
+                     xlab="Share of records serving the journey with structured data + a detected transaction signal (Tier 3)",
+                     ylab="Share with a chat signal")
 leg_groups = legend([("Five African focus markets", TIDE), ("India and Brazil", GOLD), ("United States", BASALT)])
 
 # ---------- tables ----------
@@ -128,9 +128,9 @@ def vrow(label, k, kind="agree"):
     a = V[k]["agreement"]
     return (f"<tr><td class='l'>{label}</td><td>{P(a[0])}</td><td>{P(a[1][0], 0)} to {P(a[1][1], 0)}</td><td>{a[2]}</td>"
             f"<td>{P(V[k]['coder_disagreement'][0], 0)}</td></tr>")
-VL = [("Tier", "tier"), ("Chat exit", "chat_exit"), ("Transaction capability", "transact"),
-      ("Commerce or service structured data", "commerce_schema"), ("Blocking bot management", "bot_management"),
-      ("AI agent wall", "agent_wall"), ("Local or foreign", "local"), ("Vertical", "vertical"), ("Business model", "business_model")]
+VL = [("Tier", "tier"), ("Chat signal label", "chat_exit"), ("Transaction signal label", "transact"),
+      ("Commerce or service structured data", "commerce_schema"), ("Bot defence label", "bot_management"),
+      ("Robots.txt agent refusal label", "agent_wall"), ("Local or foreign", "local"), ("Vertical", "vertical"), ("Business model", "business_model")]
 val_rows = "".join(vrow(l, k) for l, k in sorted(VL, key=lambda x: -V[x[1]]["agreement"][0]))
 JN = sorted(V["journeys"].items(), key=lambda kv: -(kv[1]["p"] or 0))
 jour_rows = "".join(f"<tr><td class='l'>{j[0].upper() + j[1:]}</td><td>{P(x['p'], 0)}</td><td>{x['pn']}</td><td>{P(x['r'], 0)}</td>"
@@ -165,10 +165,10 @@ own_rows2 = "".join([
     orow("Unknown, after signs added", lambda d: P(d["X"] / d["n"], 0)),
 ])
 own_rows3 = "".join([
-    orow("Walled, local sites", lambda d: P(d["xl"][1] / d["xl"][0])),
-    orow("Walled, foreign sites", lambda d: P(d["xf"][1] / d["xf"][0])),
-    orow("Chat leakage, local commercial sites", lambda d: P(d["xl"][3] / d["xl"][2])),
-    orow("Chat leakage, foreign commercial sites", lambda d: P(d["xf"][3] / d["xf"][2])),
+    orow("Tier 0 composite, local sites", lambda d: P(d["xl"][1] / d["xl"][0])),
+    orow("Tier 0 composite, foreign sites", lambda d: P(d["xf"][1] / d["xf"][0])),
+    orow("Chat signal, no checkout: local commercial sites", lambda d: P(d["xl"][3] / d["xl"][2])),
+    orow("Chat signal, no checkout: foreign commercial sites", lambda d: P(d["xf"][3] / d["xf"][2])),
     orow("Local share, H1 agent canon group", lambda d: P(d["h"][0][0] / d["h"][0][1], 0)),
     orow("Local share, H1 comparison group", lambda d: P(d["h"][1][0] / d["h"][1][1], 0)),
 ])
@@ -185,8 +185,46 @@ lkf = [OWN[c]["xf"][3] / OWN[c]["xf"][2] for c in FOCUS]
 ccs = [OWN[c]["U"][2] / OWN[c]["U"][1] for c in FOCUS]
 fcc = max(OWN[c]["F"][2] / OWN[c]["F"][0] for c in FOCUS)
 
+# counts added in version 1.3.0 (v13_data.json, from code/v13.py on the site level data)
+V13 = json.load(open(f"{HERE}/../results/v13_data.json"))
+W, T3, T2 = V13["walls"], V13["tier3"], V13["tier2_five"]
+assert T2["rows"] == pool_leak_num and T2["commercial_rows"] == pool_leak_den and V13["tier2_us"]["rows"] == leak_n["us"]
+assert all(abs(T3[c]["original_share"] - t3[c]) < 6e-5 for c in CONF) and all(abs(W[c]["tier0"] / W[c]["laddered"] - t0[c]) < 6e-5 for c in CONF)
+r3s = V13["strict_rule"]["h2_agent_actionable_local"]
+CARD = V13["card"]
+assert all(abs(CARD[c]["card_detected"] / CARD[c]["eligible"] - R["H6a"]["point"][c]) < 6e-5 for c in CONF)
+ch_rr = hbars([(NAME[c], W[c]["robots_refusal_share"]) for c in CONF], label_w=92, bar_h=9, gap=3, xmax=0.16,
+              colours=[GROUP_COL[c] for c in CONF], group_gaps=(5,), ticks=[0, 0.05, 0.1, 0.15])
+ch_bd = hbars([(NAME[c], W[c]["bot_defence_share"]) for c in CONF], label_w=92, bar_h=9, gap=3, xmax=0.16,
+              colours=[GROUP_COL[c] for c in CONF], group_gaps=(5,), ticks=[0, 0.05, 0.1, 0.15])
+h6 = lambda c: f"{CARD[c]['card_detected']} of {CARD[c]['eligible']}"
+ch_pay = hbars([(NAME[c], R["H6a"]["point"][c]) for c in CONF], label_w=92, xmax=1.32, colours=[GROUP_COL[c] for c in CONF],
+               group_gaps=(5,), ticks=[0, 0.25, 0.5, 0.75, 1.0], note=[f"·  {h6(c)}" for c in CONF])
+assert all(abs(V13["released_rule"]["h2_agent_actionable_local"][c] - t3_local[c]) < 6e-5 for c in CONF)
+
 # ---------- text values ----------
 T = dict(
+    rev_date=REV_DATE, unread_focus=rng([W[c]["unread_policy"] / W[c]["laddered"] for c in FOCUS]), unread_us=P(W["us"]["unread_policy"] / W["us"]["laddered"]),
+    rrr_us=P(W["us"]["robots_refusal_share_readable"]), rrr_focus=rng([W[c]["robots_refusal_share_readable"] for c in FOCUS]), ch_rr=ch_rr, ch_bd=ch_bd, distinct=N(V13["distinct_origins"]), multi=N(V13["origins_in_more_than_one_country"]),
+    pm_us1=P(R["H4"]["point"]["us"]), t2_provider=T2["detected_payment_provider"],
+    h6_ke=h6("ke"), h6_gh=h6("gh"), h6_us=h6("us"), h6_za=h6("za"),
+    h6_cells="".join(f"<td>{CARD[c]['card_detected']}/{CARD[c]['eligible']}</td>" for c in CONF),
+    t3b_cells="".join(f"<td>{P(T3[c]['original_share'])}</td>" for c in CONF),
+    t3s_cells="".join(f"<td>{P(T3[c]['strict_share'])}</td>" for c in CONF),
+    rr_cells="".join(f"<td>{P(W[c]['robots_refusal_share'])}</td>" for c in CONF), t2_distinct=N(T2["distinct_origins"]), t2_rule_label=N(T2["rule_label_payment_in_chat"]),
+    t2_service=N(T2["business_model"]["service business"]), t2_store=N(T2["business_model"]["direct merchant store"]),
+    t2_market=N(T2["business_model"]["marketplace"]), t2_edu=N(T2["vertical"]["education"]),
+    t2_fin=N(T2["vertical"]["finance and payments"]), t2_retail=N(T2["vertical"]["commerce and retail"]),
+    rr_us=P(W["us"]["robots_refusal_share"]), rr_focus=rng([W[c]["robots_refusal_share"] for c in FOCUS]),
+    bd_us=P(W["us"]["bot_defence_share"]), bd_focus=rng([W[c]["bot_defence_share"] for c in FOCUS]),
+    us_t0=N(W["us"]["tier0"]), us_rr_n=N(W["us"]["robots_refusal"]), us_bot_only=N(W["us"]["bot_defence_only"]),
+    awnl_focus=rng([W[c]["named_agent_wall_share_laddered"] for c in FOCUS]), awnl_us=P(W["us"]["named_agent_wall_share_laddered"]),
+    t3s_focus=rng([T3[c]["strict_share"] for c in FOCUS]), t3s_us=P(T3["us"]["strict_share"]),
+    t3_ke=T3["ke"]["original"], t3s_ke=T3["ke"]["strict"], lad_ke=N(T3["ke"]["laddered"]),
+    t3_five=T3["five"]["original"], t3_ecom_five=T3["five"]["original"] - T3["five"]["strict"],
+    t3_us_n=T3["us"]["original"], t3_ecom_us=T3["us"]["original"] - T3["us"]["strict"],
+    r3s_focus=rng([r3s[c] for c in FOCUS]), r3s_us=P(r3s["us"]), h5s_gap=f"{abs(V13['strict_rule']['h5_mean_gap']) * 100:.1f}",
+    v_tier_dis1=P(V["tier"]["coder_disagreement"][0]),
     slug=SLUG, date=DATE, n_an=N(n_an), n_an_conf=N(n_an_conf), cov_total=N(cov_total),
     pool_leak=P(pool_leak), pool_leak_num=N(pool_leak_num), pool_leak_den=N(pool_leak_den),
     us_leak_n=leak_n["us"], us_comm=N(C["us"]["commercial_or_service"]),
@@ -252,8 +290,8 @@ T = dict(
     unk_after=rng(unk_after, 0), wl_after=rng(wl), lk_after=rng(lk), wf_after=rng(wf), lkf_after=rng(lkf), cc_share=rng(ccs, 0), f_cc_max=P(fcc, 0),
     gh_gap2=P(gh_gap, 0).rstrip("%"), gh_reg=P(gh_reg, 0).rstrip("%"), gh_n=f"{OWN['gh']['h'][0][1]}",
     us_ev_l=P(OWN["us"]["L"][1] / OWN["us"]["L"][0], 0), us_ev_f=P(OWN["us"]["F"][1] / OWN["us"]["F"][0], 0),
-    title_full="24/7 Agents and the African Web: In five African markets, one commercial website in 14 ends the sale in a chat app",
-    meta_desc="On the top 5,000 websites of Nigeria, Kenya, South Africa, Ghana and Egypt, one commercial site in 14 sends buyers to WhatsApp or Telegram with no web checkout; in the United States, 2 of 1,885 do. Fewer sites refuse AI agents than in the United States; the sale, with its chat and payment, is where agents would stop.",
+    title_full="24/7 Agents and the African Web: Where shopping agents may encounter chat: a website study across five African markets",
+    meta_desc="On the top 5,000 websites of Nigeria, Kenya, South Africa, Ghana and Egypt, 777 of 11,042 commercial or service website records showed a WhatsApp or Telegram signal and no web checkout detected by home page rules. The study did not test whether customers could order in chat or whether an agent could complete either path.",
 )
 
 

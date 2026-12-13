@@ -192,7 +192,7 @@ page = f"""<!DOCTYPE html>
 <li><a href="https://llmstxt.org/">The llms.txt proposal</a></li>
       </ol>
     </section>
-    <p class="next">Read next: <a href="/reading-bill/">On the median African web page, 98% of the HTML an AI agent reads is markup, not text</a></p>
+    <p class="next">Read next: <a href="/reading-bill/">The Reading Bill: What Changes When an AI Agent Reads the Tree Instead of the HTML?</a></p>
   </article>
 </main>
 {footer}"""

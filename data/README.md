@@ -1,6 +1,6 @@
 # Site level data: 24/7 Agents and the African Web
 
-Tom Bruno (2026). Site level data for 24/7 Agents and the African Web: In five African markets, one commercial website in 14 ends the sale in a chat app. doi:10.5281/zenodo.24659288 · Report: https://tbrunoh.github.io/agentic-fork/ · Code: https://github.com/tbrunoh/agentic-fork · Preregistration: https://osf.io/p6xet
+Tom Bruno (2026). Site level data for 24/7 Agents and the African Web: Where shopping agents may encounter chat: a website study across five African markets. Version 1.3.0, corrected 13 December 2026. doi:10.5281/zenodo.24659288 · Report: https://tbrunoh.github.io/agentic-fork/ · Code: https://github.com/tbrunoh/agentic-fork · Preregistration: https://osf.io/p6xet
 
 These files hold one record per site, policy check, ownership check and validation call behind every number in the report. All files are gzipped JSON Lines (one JSON object per line) unless noted. Origins are public websites taken from the Chrome UX Report, October 2026, matched to home pages in the November 2026 HTTP Archive mobile crawl.
 
@@ -17,7 +17,7 @@ These files hold one record per site, policy check, ownership check and validati
 | `validation/sample.jsonl.gz` | 300 | The stratified validation sample. |
 | `validation/opus*.jsonl.gz` | 454 | Raw responses from Claude Opus 5.5 as second coder: an early unsharded run (7 records), the first run in six shards (293, failed calls included) and the batch run (154). The scorer skips failed calls and keeps a parsed response per site. |
 | `validation/deepseek_*.jsonl.gz` | 300 | Raw responses from DeepSeek V4.1 Flash on Vertex AI as third coder, in six shards. |
-| `results/` | | `results.json` and the three sensitivity runs, `descriptives.json`, `validation.json`, `rg.json` (error corrected estimates), `report_data.json` and `own_data.json` (the ownership check). Plain JSON. |
+| `results/` | | `report_data.json` (every figure in the report, with the verdicts of the three sensitivity runs, the descriptives, the validation scores and the error corrected estimates), `precise.txt` (unrounded values), `own_data.json` (the ownership check), `v13_data.json` (the counts added in version 1.3.0, from `code/v13.py`) and `observations_2026-12-12.md` (two home pages opened on that day). Plain JSON and text. The separate `results.json`, `descriptives.json`, `validation.json` and `rg.json` files that the pipeline writes are not in this archive; their contents are in `report_data.json`. |
 
 ## Fields in sites.jsonl
 
@@ -33,13 +33,13 @@ These files hold one record per site, policy check, ownership check and validati
 | `laddered` | On the readiness ladder (news and media, betting and adult sites are left off) |
 | `comm` | Laddered and commercial (business model not media or public service) |
 | `tier` | 0 Walled, 1 Brochureware, 2 WhatsApp Cliff, 3 Agent-Actionable; null when not laddered. Rules apply in order 0, 3, 2, 1 |
-| `chat`, `social` | A chat exit (WhatsApp or Telegram) or a social exit on the home page |
-| `rails` | Payment rails detected: card, mobile money, bank transfer, cash, payment in chat |
-| `payable` | A detected provider accepts cards on the merchant checkout |
-| `transact` | A way to transact on the web: a detected provider, a cart or checkout, or a structured data action |
+| `chat`, `social` | A chat signal (a WhatsApp or Telegram link, or the WhatsApp Business Chat technology) or a social link on the home page |
+| `rails` | Payment rails detected: card, mobile money, bank transfer, cash, payment in chat. Payment in chat is a rule assigned label (a commercial site with a chat signal and no other rail detected); no payment was observed |
+| `payable` | A detected provider is listed as supporting card payments (detection lists, section 2) |
+| `transact` | A detected transaction signal: a payment provider, a cart or checkout (a technology in HTTP Archive's Ecommerce category), or a structured data action. In `signals.jsonl.gz` these are `providers`, `cart_checkout` and `schema_action` |
 | `commerce_schema` | Commerce or service structured data |
-| `agent_wall` | robots.txt refuses at least one AI agent (named or by a blanket rule) |
-| `agent_wall_named` | robots.txt refuses an AI agent by name |
+| `agent_wall` | robots.txt disallows at least one tracked AI user-agent identifier (named or by a blanket rule) |
+| `agent_wall_named` | robots.txt disallows a tracked AI user-agent identifier by name |
 | `training_wall` | robots.txt refuses a training crawler |
 | `pm_wall` | Every training crawler refusal comes from Cloudflare's managed robots.txt lines |
 | `bot` | Enterprise bot management detected (Akamai Bot Manager, DataDome, PerimeterX, Kasada) |

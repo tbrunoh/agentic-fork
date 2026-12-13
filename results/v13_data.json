@@ -1,0 +1,263 @@
+{
+ "rows": 75532,
+ "distinct_origins": 39998,
+ "origins_in_more_than_one_country": 8185,
+ "rows_confirmatory": 28054,
+ "tier2_five": {
+  "rows": 777,
+  "commercial_rows": 11042,
+  "distinct_origins": 713,
+  "rule_label_payment_in_chat": 762,
+  "business_model": {
+   "service business": 422,
+   "direct merchant store": 87,
+   "fintech or wallet": 62,
+   "subscription or utility account": 51,
+   "marketplace": 43,
+   "booking or aggregator platform": 40,
+   "brochure site": 38,
+   "classifieds": 34
+  },
+  "vertical": {
+   "education": 184,
+   "other": 172,
+   "finance and payments": 121,
+   "commerce and retail": 88,
+   "telecoms and utilities": 84,
+   "jobs": 46,
+   "transport": 26,
+   "travel and hospitality": 17,
+   "health": 16,
+   "events": 14,
+   "food": 4,
+   "groceries": 3,
+   "government": 2
+  },
+  "origins_in_all_five": [
+   "https://alison.com",
+   "https://m.pocketoption.com",
+   "https://www.zerogpt.com"
+  ],
+  "detected_payment_provider": 13
+ },
+ "tier2_us": {
+  "rows": 2,
+  "commercial_rows": 1885,
+  "origins": [
+   "https://www.ck12.org",
+   "https://www.zerogpt.com"
+  ]
+ },
+ "walls": {
+  "ng": {
+   "laddered": 3018,
+   "tier0": 187,
+   "robots_refusal": 132,
+   "bot_defence_only": 55,
+   "robots_refusal_share": 0.0437375745526839,
+   "bot_defence_share": 0.018886679920477135,
+   "unread_policy": 171,
+   "robots_refusal_share_readable": 0.04636459430979979,
+   "named_agent_wall_share_laddered": 0.015904572564612324
+  },
+  "ke": {
+   "laddered": 2980,
+   "tier0": 206,
+   "robots_refusal": 150,
+   "bot_defence_only": 56,
+   "robots_refusal_share": 0.050335570469798654,
+   "bot_defence_share": 0.019798657718120807,
+   "unread_policy": 299,
+   "robots_refusal_share_readable": 0.05594927265945543,
+   "named_agent_wall_share_laddered": 0.016107382550335572
+  },
+  "za": {
+   "laddered": 2838,
+   "tier0": 245,
+   "robots_refusal": 182,
+   "bot_defence_only": 63,
+   "robots_refusal_share": 0.06412966878083157,
+   "bot_defence_share": 0.022903453136011276,
+   "unread_policy": 163,
+   "robots_refusal_share_readable": 0.06803738317757009,
+   "named_agent_wall_share_laddered": 0.016913319238900635
+  },
+  "gh": {
+   "laddered": 2990,
+   "tier0": 206,
+   "robots_refusal": 128,
+   "bot_defence_only": 78,
+   "robots_refusal_share": 0.04280936454849498,
+   "bot_defence_share": 0.02709030100334448,
+   "unread_policy": 238,
+   "robots_refusal_share_readable": 0.046511627906976744,
+   "named_agent_wall_share_laddered": 0.017391304347826087
+  },
+  "eg": {
+   "laddered": 2631,
+   "tier0": 190,
+   "robots_refusal": 142,
+   "bot_defence_only": 48,
+   "robots_refusal_share": 0.05397187381223869,
+   "bot_defence_share": 0.01976434815659445,
+   "unread_policy": 218,
+   "robots_refusal_share_readable": 0.05884790716949855,
+   "named_agent_wall_share_laddered": 0.020524515393386546
+  },
+  "in": {
+   "laddered": 2142,
+   "tier0": 169,
+   "robots_refusal": 111,
+   "bot_defence_only": 58,
+   "robots_refusal_share": 0.05182072829131653,
+   "bot_defence_share": 0.029878618113912233,
+   "unread_policy": 239,
+   "robots_refusal_share_readable": 0.05832895428271151,
+   "named_agent_wall_share_laddered": 0.014472455648926238
+  },
+  "br": {
+   "laddered": 2089,
+   "tier0": 222,
+   "robots_refusal": 151,
+   "bot_defence_only": 71,
+   "robots_refusal_share": 0.07228338918142652,
+   "bot_defence_share": 0.03590234561991384,
+   "unread_policy": 260,
+   "robots_refusal_share_readable": 0.0825587752870421,
+   "named_agent_wall_share_laddered": 0.02106270943034945
+  },
+  "us": {
+   "laddered": 2366,
+   "tier0": 527,
+   "robots_refusal": 208,
+   "bot_defence_only": 319,
+   "robots_refusal_share": 0.08791208791208792,
+   "bot_defence_share": 0.13736263736263737,
+   "unread_policy": 276,
+   "robots_refusal_share_readable": 0.09952153110047847,
+   "named_agent_wall_share_laddered": 0.03296703296703297
+  }
+ },
+ "card": {
+  "ng": {
+   "eligible": 73,
+   "card_detected": 68
+  },
+  "ke": {
+   "eligible": 114,
+   "card_detected": 88
+  },
+  "za": {
+   "eligible": 238,
+   "card_detected": 237
+  },
+  "gh": {
+   "eligible": 112,
+   "card_detected": 84
+  },
+  "eg": {
+   "eligible": 246,
+   "card_detected": 225
+  },
+  "in": {
+   "eligible": 151,
+   "card_detected": 140
+  },
+  "br": {
+   "eligible": 77,
+   "card_detected": 74
+  },
+  "us": {
+   "eligible": 247,
+   "card_detected": 247
+  }
+ },
+ "tier3": {
+  "ng": {
+   "laddered": 3018,
+   "original": 43,
+   "strict": 26,
+   "original_share": 0.014247846255798542,
+   "strict_share": 0.008614976805831677
+  },
+  "ke": {
+   "laddered": 2980,
+   "original": 61,
+   "strict": 27,
+   "original_share": 0.02046979865771812,
+   "strict_share": 0.009060402684563758
+  },
+  "za": {
+   "laddered": 2838,
+   "original": 74,
+   "strict": 35,
+   "original_share": 0.026074700493305146,
+   "strict_share": 0.01233262861169838
+  },
+  "gh": {
+   "laddered": 2990,
+   "original": 61,
+   "strict": 41,
+   "original_share": 0.02040133779264214,
+   "strict_share": 0.0137123745819398
+  },
+  "eg": {
+   "laddered": 2631,
+   "original": 80,
+   "strict": 43,
+   "original_share": 0.03040668947168377,
+   "strict_share": 0.016343595591030026
+  },
+  "in": {
+   "laddered": 2142,
+   "original": 42,
+   "strict": 31,
+   "original_share": 0.0196078431372549,
+   "strict_share": 0.014472455648926238
+  },
+  "br": {
+   "laddered": 2089,
+   "original": 70,
+   "strict": 16,
+   "original_share": 0.03350885591191958,
+   "strict_share": 0.007659167065581618
+  },
+  "us": {
+   "laddered": 2366,
+   "original": 49,
+   "strict": 28,
+   "original_share": 0.020710059171597635,
+   "strict_share": 0.011834319526627219
+  },
+  "five": {
+   "original": 319,
+   "strict": 172
+  }
+ },
+ "released_rule": {
+  "h5_mean_gap": -0.028992631818580427,
+  "h2_agent_actionable_local": {
+   "ng": 0.03551912568306015,
+   "ke": 0.07374631268436582,
+   "za": 0.04798464491362764,
+   "gh": 0.07605633802816902,
+   "eg": 0.1228070175438597,
+   "in": 0.038461538461538436,
+   "br": 0.0736,
+   "us": 0.02030456852791873
+  }
+ },
+ "strict_rule": {
+  "h5_mean_gap": -0.011784179674158166,
+  "h2_agent_actionable_local": {
+   "ng": 0.010928961748633892,
+   "ke": 0.017699115044247815,
+   "za": 0.028790786948176605,
+   "gh": 0.04225352112676062,
+   "eg": 0.05847953216374269,
+   "in": 0.023076923076923106,
+   "br": 0.009600000000000053,
+   "us": 0.010152284263959421
+  }
+ }
+}

@@ -1,8 +1,8 @@
 {
-  "title": "In five African markets, one commercial website in 14 ends the sale in a chat app. In the United States, 2 of 1,885 do.",
+  "title": "Where shopping agents may encounter chat: a website study across five African markets",
   "upload_type": "publication",
   "publication_type": "report",
-  "description": "A preregistered study (osf.io/p6xet) of the top 5,000 websites in Nigeria, Kenya, South Africa, Ghana and Egypt against India, Brazil and the United States, with 13 further African countries as a continental check, on the November 2026 HTTP Archive crawl and a robots.txt and llms.txt sweep. One commercial site in 14 in the five African markets sends buyers to WhatsApp or Telegram with no web checkout (777 of 11,042, or 7.0%; 5.0% to 8.7% by country), against 2 of 1,885 (0.11%) in the United States. Fewer sites in the five markets are walled to AI agents by robots.txt refusals or bot defences (6.2% to 8.6% against 22.3%), and a similar share are ready for an agent to act (1.4% to 3.0% against 2.1%); 77% of sites serving a Critical User Journey with a non chat payment rail accept cards in Kenya, and 75% in Ghana; and 37% to 50% of AI training walls sit inside Cloudflare's managed block, against 13%. This archive holds the report, the registration attachments, site level data, aggregate results and the code.",
+  "description": "A preregistered study (osf.io/p6xet) of the top 5,000 websites in Nigeria, Kenya, South Africa, Ghana and Egypt against India, Brazil and the United States, with 13 further African countries as a continental check, on the November 2026 HTTP Archive crawl and a robots.txt and llms.txt sweep. In the five African markets, 777 of 11,042 sampled commercial or service website records (713 distinct origins; 7.0%; 5.0% to 8.7% by country) showed a WhatsApp or Telegram signal and had no web checkout detected by the home page rules, against 2 of 1,885 (0.11%) in the United States. The study did not test whether customers could order in chat, whether checkout existed elsewhere on the site, or whether an agent could complete either path. A smaller share of laddered records in the five markets had a robots.txt rule that disallowed at least one tracked AI user-agent identifier (4.3% to 6.4% against 8.8%), and fewer showed a detected bot defence (1.9% to 2.7% against 13.7%); neither measure shows how often an agent was blocked; records with structured data and a detected transaction signal are a similar share (1.4% to 3.0% against 2.1%, or 0.9% to 1.6% against 1.2% under a stricter, exploratory rule); a card rail was detected on 88 of 114 eligible records in Kenya and 84 of 112 in Ghana, against 247 of 247 in the United States; and 37% to 50% of detected AI training crawler refusals sat entirely inside Cloudflare marked rules, against 86 of 658 (13.1%). This archive holds the report, the registration attachments, site level data, aggregate results and the code.",
   "creators": [
     {
       "name": "Bruno, Tom"
@@ -28,5 +28,6 @@
       "relation": "isDocumentedBy",
       "resource_type": "publication-report"
     }
-  ]
+  ],
+  "version": "1.3.0"
 }
